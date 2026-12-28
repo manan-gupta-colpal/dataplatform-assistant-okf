@@ -2,104 +2,88 @@
 name: okf-office-to-bundle
 description: >-
   Convert Office documents (.docx, .pptx, .xlsx) into an Open Knowledge Format
-  (OKF) v0.3 Markdown bundle, extract media, and describe images in plain
-  language. Use when the user asks to build or refresh an OKF bundle from
-  Office files, convert docs/decks/spreadsheets to OKF, turn images into words
-  for Markdown concepts, or regenerate this dataplatform-assistant-okf
-  knowledge repo. Prefer this skill over ad-hoc conversion when working in
-  this repository.
+  (OKF) v0.3 Markdown bundle and bake image meaning into concept Markdown. Use
+  when building or refreshing this dataplatform-assistant-okf knowledge repo,
+  converting decks/docs/spreadsheets to OKF, or adding image descriptions to
+  concepts. This skill is Markdown-only (no committed scripts).
 ---
 
 # Office documents → OKF bundle
 
-Produces an OKF v0.3 concept tree from Office inputs. This repo intentionally
-**does not** write `log.md`.
+Produce OKF v0.3 concepts from Office inputs. **Never write `log.md`.** Never
+mention private Office-archive folder paths in agent-facing Markdown. Image
+meaning belongs in each concept under `# Image descriptions`.
 
-## Layout (agent-facing)
+There are **no Python files in this repo**. If you need automation, run
+ephemeral commands in the shell and do not commit `.py` files.
+
+## Agent-facing layout
 
 ```
-policies/             # Policy concepts
-playbooks/            # Playbook concepts
-references/           # Reference concepts
-assets/               # extracted media (after logo cleanup)
-index.md              # bundle root (okf_version: "0.3")
-tools/                # converters + validator
+policies/      # Policy concepts
+playbooks/     # Playbook concepts
+references/    # Reference concepts
+assets/        # extracted media (optional; text is in the MD)
+index.md       # bundle root (okf_version: "0.3")
 ```
-
-Do **not** document, link, list, or mention any private archive folders for
-original binaries in concept Markdown, `index.md`, `README.md`, or other
-agent-facing text. The converter reads its input path from the `INPUT`
-constant in `tools/convert_input_to_okf.py` only.
 
 ## Procedure
 
-### 1. Place inputs
+### 1. Inputs
 
-Add Office files to the converter `INPUT` directory defined in
-`tools/convert_input_to_okf.py`. Do not put Markdown there. Do not name that
-directory in generated content.
+Place Office files in the converter’s private `INPUT` directory (see the
+`INPUT` path convention in [references/conversion.md](references/conversion.md)).
+Do not name that directory in generated content.
 
-### 2. Convert
+### 2. Convert each Office file → one concept
 
-```bash
-python tools/convert_input_to_okf.py
-```
+Follow [references/conversion.md](references/conversion.md):
 
-This extracts text/tables/slides, pulls OpenXML media into `assets/`, writes
-concept Markdown with YAML frontmatter, directory `index.md` files, and root
-`index.md`. It **never** creates `log.md`. Provenance uses `office://<filename>`
-only (never a filesystem folder path).
+1. Classify into `policies` / `playbooks` / `references` and set `type`, `tags`,
+   optional `status` (`draft` / `deprecated`).
+2. Extract text (headings, paragraphs, tables, slides, sheets).
+3. Optionally extract OpenXML `*/media/*` into `assets/<slug>__<media-name>`.
+4. Write Markdown with YAML frontmatter. Provenance:
+   - `sources[].resource: "office://<original-filename>"`
+   - `sources[].title: "<original-filename>"`
+5. Body intro: extracted from `` `<original-filename>` `` — no folder paths.
+6. If media exists, list under `# Extracted assets` with relative links
+   `../assets/...`.
+7. After describing images (vision Read tool and/or ephemeral OCR), add
+   `# Image descriptions` with one `## <asset-basename>` per image.
 
-### 3. Clean logos / duplicates
+### 3. Indexes
 
-```bash
-python .cursor/skills/okf-clean-logos/scripts/clean_logos.py --bundle .
-```
+- Each of `policies/`, `playbooks/`, `references/`: `index.md` **without**
+  frontmatter; bullets `* [Title](file.md) - description`.
+- Root `index.md` **with** frontmatter: `okf_version: "0.3"`, `title`,
+  `description`. Link the three directories and optionally `assets/`.
+- **Do not** create `log.md`.
 
-### 4. Images → words
+### 4. Validate by hand (or ephemeral checker)
 
-Preferred automated path (EasyOCR):
-
-```bash
-python tools/ocr_assets_to_words.py
-python tools/inject_image_descriptions.py
-```
-
-That writes `tools/image_descriptions.json` (basename → text) and adds or
-replaces an `# Image descriptions` section in each concept that lists assets.
-
-For diagrams where OCR misses structure, use the Read tool (vision) on the
-image and improve that entry in `tools/image_descriptions.json`, then re-run
-`inject_image_descriptions.py`.
-
-### 5. Validate (optional)
-
-```bash
-python tools/validate.py .
-```
-
-Treat `W120` on non-concept docs (e.g. README) as expected. Missing `log.md`
-is allowed by OKF.
+Check [references/SPEC.md](references/SPEC.md) §11.1 mentally or with a
+throwaway command. Expected: README may warn as non-concept (`W120`). Missing
+`log.md` is fine.
 
 ## Rules
 
-1. **Do not invent facts.** Only extract what the Office source supports.
-2. **Provenance:** keep `sources` pointing at `office://<filename>` (title = filename).
-3. **Authorship:** set `generated.by` to your actor (e.g. `cursor/<model>`).
-4. **No false verification.** Do not add `verified` for content you just generated.
-5. **No log.md** in this repository unless the user explicitly asks for one.
-6. **Never expose private input archives** in agent-facing Markdown or indexes.
+1. Do not invent facts; only what the Office source supports.
+2. `generated.by` = your actor (e.g. `cursor/<model>`); RFC 3339 `generated.at`.
+3. No `verified` entries for content you just generated.
+4. Never expose private input-archive paths in Markdown, indexes, or README.
+5. Do not commit `.py`, `__pycache__`, or OCR temp artifacts.
+6. Prefer baking image text into MD over asking consumers to open binaries.
 
 ## When refreshing
 
-1. Add/replace Office files in the converter `INPUT` directory.
-2. Re-run convert → clean logos → describe new/changed images → inject.
-3. Diff concept Markdown before committing.
-4. Grep the tree for the private folder name and remove any accidental mentions.
+1. Add/replace Office files in the private INPUT directory.
+2. Convert → describe images → bake into MD → refresh indexes.
+3. Diff before committing; grep for accidental private-folder mentions.
 
 ## References
 
-- Spec notes: [tools/SPEC.md](../../../tools/SPEC.md)
-- Frontmatter: [tools/frontmatter.md](../../../tools/frontmatter.md)
-- Templates: [tools/templates.md](../../../tools/templates.md)
-- Logo cleaner skill: [../okf-clean-logos/SKILL.md](../okf-clean-logos/SKILL.md)
+- [references/conversion.md](references/conversion.md) — classify, extract, frontmatter shape
+- [references/SPEC.md](references/SPEC.md)
+- [references/frontmatter.md](references/frontmatter.md)
+- [references/templates.md](references/templates.md)

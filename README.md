@@ -2,21 +2,13 @@
 
 OKF v0.3 knowledge bundle for Colgate data-platform standards, playbooks, and references.
 
-Concept Markdown (with YAML frontmatter) lives under `policies/`, `playbooks/`, and `references/`. Extracted diagrams and screenshots are in `assets/`, with plain-language `# Image descriptions` sections inside the related Markdown files.
+Concept Markdown (with YAML frontmatter) lives under `policies/`, `playbooks/`, and `references/`. Image meaning is baked into those files under `# Image descriptions`.
 
-This bundle intentionally has **no `log.md`**.
+This bundle intentionally has **no `log.md`** and **no committed Python**.
 
-## Quick start for agents
-
-Use the project skill [`.cursor/skills/okf-office-to-bundle/SKILL.md`](.cursor/skills/okf-office-to-bundle/SKILL.md) to refresh the bundle from Office inputs.
-
-```bash
-python tools/convert_input_to_okf.py
-python .cursor/skills/okf-clean-logos/scripts/clean_logos.py --bundle .
-# describe images → tools/image_descriptions.json
-python tools/inject_image_descriptions.py
-```
-
-## Bundle entry
+## For agents
 
 Start at [`index.md`](index.md).
+
+To refresh from Office inputs, follow
+[`.cursor/skills/okf-office-to-bundle/SKILL.md`](.cursor/skills/okf-office-to-bundle/SKILL.md).
