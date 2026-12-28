@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+tools/image_desc_parts/
+tools/image_batch_*.txt
+.venv/
+venv/
+*.egg-info/
