@@ -617,42 +617,6 @@ Docs : Atlan & Sigma/Domo Integration
 
 Thank you!
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [spicy-mint-4-release-deck__image39.png](../assets/spicy-mint-4-release-deck__image39.png)
-- [spicy-mint-3-release-deck__image43.jpg](../assets/spicy-mint-3-release-deck__image43.jpg)
-- [spicy-mint-4-release-deck__image48.png](../assets/spicy-mint-4-release-deck__image48.png)
-- [spicy-mint-3-release-deck__image5.png](../assets/spicy-mint-3-release-deck__image5.png)
-- [spicy-mint-3-release-deck__image25.png](../assets/spicy-mint-3-release-deck__image25.png)
-- [spicy-mint-3-release-deck__image58.png](../assets/spicy-mint-3-release-deck__image58.png)
-- [spicy-mint-4-release-deck__image38.png](../assets/spicy-mint-4-release-deck__image38.png)
-- [spicy-mint-4-release-deck__image60.jpg](../assets/spicy-mint-4-release-deck__image60.jpg)
-- [spicy-mint-4-release-deck__image30.png](../assets/spicy-mint-4-release-deck__image30.png)
-- [spicy-mint-4-release-deck__image47.png](../assets/spicy-mint-4-release-deck__image47.png)
-- [upgrading-to-centralized-dockerfile-deployments__image1.png](../assets/upgrading-to-centralized-dockerfile-deployments__image1.png)
-- [spicy-mint-3-release-deck__image11.png](../assets/spicy-mint-3-release-deck__image11.png)
-- [spicy-mint-3-release-deck__image19.png](../assets/spicy-mint-3-release-deck__image19.png)
-- [spicy-mint-3-release-deck__image6.png](../assets/spicy-mint-3-release-deck__image6.png)
-- [spicy-mint-4-release-deck__image59.jpg](../assets/spicy-mint-4-release-deck__image59.jpg)
-- [spicy-mint-4-release-deck__image54.png](../assets/spicy-mint-4-release-deck__image54.png)
-- [spicy-mint-4-release-deck__image58.jpg](../assets/spicy-mint-4-release-deck__image58.jpg)
-- [spicy-mint-5-release-deck__image8.jpg](../assets/spicy-mint-5-release-deck__image8.jpg)
-- [spicy-mint-4-release-deck__image51.png](../assets/spicy-mint-4-release-deck__image51.png)
-- [spicy-mint-4-release-deck__image35.png](../assets/spicy-mint-4-release-deck__image35.png)
-- [spicy-mint-4-release-deck__image55.jpg](../assets/spicy-mint-4-release-deck__image55.jpg)
-- [spicy-mint-3-release-deck__image1.png](../assets/spicy-mint-3-release-deck__image1.png)
-- [spicy-mint-3-release-deck__image24.png](../assets/spicy-mint-3-release-deck__image24.png)
-- [spicy-mint-4-release-deck__image56.jpg](../assets/spicy-mint-4-release-deck__image56.jpg)
-- [spicy-mint-4-release-deck__image1.png](../assets/spicy-mint-4-release-deck__image1.png)
-- [spicy-mint-4-release-deck__image45.png](../assets/spicy-mint-4-release-deck__image45.png)
-- [spicy-mint-4-release-deck__image31.png](../assets/spicy-mint-4-release-deck__image31.png)
-- [spicy-mint-3-release-deck__image23.png](../assets/spicy-mint-3-release-deck__image23.png)
-- [spicy-mint-3-release-deck__image21.png](../assets/spicy-mint-3-release-deck__image21.png)
-- [spicy-mint-4-release-deck__image32.png](../assets/spicy-mint-4-release-deck__image32.png)
-- [spicy-mint-3-release-deck__image57.png](../assets/spicy-mint-3-release-deck__image57.png)
-
 # External links found in the source
 
 - https://docs.google.com/presentation/d/1U7OHonUilIWMCWAjV1YJoyTcJc5J8L40JEClM0iRIWo/edit?slide=id.g336650bd85a_0_25#slide=id.g336650bd85a_0_25

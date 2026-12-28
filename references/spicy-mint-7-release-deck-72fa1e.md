@@ -497,35 +497,6 @@ Reach out to sigma_admins@colpal.com or chat with the Sigma Assistant for any qu
 
 Thank you!
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [spicy-mint-7-release-deck__image39.png](../assets/spicy-mint-7-release-deck__image39.png)
-- [spicy-mint-3-release-deck__image25.png](../assets/spicy-mint-3-release-deck__image25.png)
-- [spicy-mint-7-release-deck__image38.png](../assets/spicy-mint-7-release-deck__image38.png)
-- [spicy-mint-7-release-deck__image29.png](../assets/spicy-mint-7-release-deck__image29.png)
-- [spicy-mint-3-release-deck__image58.png](../assets/spicy-mint-3-release-deck__image58.png)
-- [spicy-mint-7-release-deck__image40.png](../assets/spicy-mint-7-release-deck__image40.png)
-- [spicy-mint-3-release-deck__image6.png](../assets/spicy-mint-3-release-deck__image6.png)
-- [spicy-mint-3-release-deck__image23.png](../assets/spicy-mint-3-release-deck__image23.png)
-- [spicy-mint-3-release-deck__image43.jpg](../assets/spicy-mint-3-release-deck__image43.jpg)
-- [spicy-mint-7-release-deck__image41.png](../assets/spicy-mint-7-release-deck__image41.png)
-- [spicy-mint-7-release-deck__image36.png](../assets/spicy-mint-7-release-deck__image36.png)
-- [spicy-mint-3-release-deck__image5.png](../assets/spicy-mint-3-release-deck__image5.png)
-- [spicy-mint-3-release-deck__image21.png](../assets/spicy-mint-3-release-deck__image21.png)
-- [spicy-mint-7-release-deck__image42.png](../assets/spicy-mint-7-release-deck__image42.png)
-- [spicy-mint-3-release-deck__image1.png](../assets/spicy-mint-3-release-deck__image1.png)
-- [spicy-mint-6-release-deck__image30.png](../assets/spicy-mint-6-release-deck__image30.png)
-- [spicy-mint-7-release-deck__image33.png](../assets/spicy-mint-7-release-deck__image33.png)
-- [spicy-mint-7-release-deck__image43.png](../assets/spicy-mint-7-release-deck__image43.png)
-- [spicy-mint-4-release-deck__image1.png](../assets/spicy-mint-4-release-deck__image1.png)
-- [spicy-mint-7-release-deck__image34.png](../assets/spicy-mint-7-release-deck__image34.png)
-- [spicy-mint-3-release-deck__image57.png](../assets/spicy-mint-3-release-deck__image57.png)
-- [spicy-mint-3-release-deck__image11.png](../assets/spicy-mint-3-release-deck__image11.png)
-- [spicy-mint-6-release-deck__image28.png](../assets/spicy-mint-6-release-deck__image28.png)
-- [spicy-mint-5-release-deck__image8.jpg](../assets/spicy-mint-5-release-deck__image8.jpg)
-
 # External links found in the source
 
 - https://onfirstup.com/colgate-palmolive/colgate-palmolive/contents/42519547

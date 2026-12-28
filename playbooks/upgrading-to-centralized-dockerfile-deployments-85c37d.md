@@ -330,14 +330,6 @@ Add in-line reference code, add link to Prod GIT example
 
 |  |  |  |
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [upgrading-to-centralized-dockerfile-deployments__image1.png](../assets/upgrading-to-centralized-dockerfile-deployments__image1.png)
-- [upgrading-to-centralized-dockerfile-deployments__image6.png](../assets/upgrading-to-centralized-dockerfile-deployments__image6.png)
-- [upgrading-to-centralized-dockerfile-deployments__image5.png](../assets/upgrading-to-centralized-dockerfile-deployments__image5.png)
-
 # External links found in the source
 
 - https://github.com/colpal/analytics-git/blob/feature/upgrade-dockerfile/dbt/Dockerfile

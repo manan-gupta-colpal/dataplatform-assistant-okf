@@ -652,44 +652,6 @@ New service accounts and Okta groups aligned to RBAC profiles in Snowflake
 
 SAP RAW, what is done differently?
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [spicy-mint-1-and-2-introduction-workshop__image39.png](../assets/spicy-mint-1-and-2-introduction-workshop__image39.png)
-- [spicy-mint-3-release-deck__image58.png](../assets/spicy-mint-3-release-deck__image58.png)
-- [spicy-mint-3-release-deck__image23.png](../assets/spicy-mint-3-release-deck__image23.png)
-- [spicy-mint-3-release-deck__image24.png](../assets/spicy-mint-3-release-deck__image24.png)
-- [spicy-mint-5-release-deck__image8.jpg](../assets/spicy-mint-5-release-deck__image8.jpg)
-- [spicy-mint-1-and-2-introduction-workshop__image38.png](../assets/spicy-mint-1-and-2-introduction-workshop__image38.png)
-- [spicy-mint-1-and-2-introduction-workshop__image46.png](../assets/spicy-mint-1-and-2-introduction-workshop__image46.png)
-- [spicy-mint-3-release-deck__image11.png](../assets/spicy-mint-3-release-deck__image11.png)
-- [spicy-mint-1-and-2-introduction-workshop__image29.png](../assets/spicy-mint-1-and-2-introduction-workshop__image29.png)
-- [spicy-mint-3-release-deck__image5.png](../assets/spicy-mint-3-release-deck__image5.png)
-- [spicy-mint-1-and-2-introduction-workshop__image30.png](../assets/spicy-mint-1-and-2-introduction-workshop__image30.png)
-- [spicy-mint-6-release-deck__image85.png](../assets/spicy-mint-6-release-deck__image85.png)
-- [spicy-mint-1-and-2-introduction-workshop__image21.png](../assets/spicy-mint-1-and-2-introduction-workshop__image21.png)
-- [spicy-mint-1-and-2-introduction-workshop__image40.png](../assets/spicy-mint-1-and-2-introduction-workshop__image40.png)
-- [spicy-mint-3-release-deck__image6.png](../assets/spicy-mint-3-release-deck__image6.png)
-- [spicy-mint-1-and-2-introduction-workshop__image24.png](../assets/spicy-mint-1-and-2-introduction-workshop__image24.png)
-- [spicy-mint-1-and-2-introduction-workshop__image37.png](../assets/spicy-mint-1-and-2-introduction-workshop__image37.png)
-- [spicy-mint-3-release-deck__image21.png](../assets/spicy-mint-3-release-deck__image21.png)
-- [spicy-mint-1-and-2-introduction-workshop__image41.png](../assets/spicy-mint-1-and-2-introduction-workshop__image41.png)
-- [spicy-mint-1-and-2-introduction-workshop__image26.png](../assets/spicy-mint-1-and-2-introduction-workshop__image26.png)
-- [spicy-mint-3-release-deck__image1.png](../assets/spicy-mint-3-release-deck__image1.png)
-- [spicy-mint-1-and-2-introduction-workshop__image35.png](../assets/spicy-mint-1-and-2-introduction-workshop__image35.png)
-- [spicy-mint-1-and-2-introduction-workshop__image33.png](../assets/spicy-mint-1-and-2-introduction-workshop__image33.png)
-- [spicy-mint-1-and-2-introduction-workshop__image43.png](../assets/spicy-mint-1-and-2-introduction-workshop__image43.png)
-- [spicy-mint-4-release-deck__image1.png](../assets/spicy-mint-4-release-deck__image1.png)
-- [spicy-mint-1-and-2-introduction-workshop__image34.png](../assets/spicy-mint-1-and-2-introduction-workshop__image34.png)
-- [spicy-mint-1-and-2-introduction-workshop__image45.png](../assets/spicy-mint-1-and-2-introduction-workshop__image45.png)
-- [spicy-mint-1-and-2-introduction-workshop__image23.jpg](../assets/spicy-mint-1-and-2-introduction-workshop__image23.jpg)
-- [spicy-mint-3-release-deck__image25.png](../assets/spicy-mint-3-release-deck__image25.png)
-- [spicy-mint-1-and-2-introduction-workshop__image31.png](../assets/spicy-mint-1-and-2-introduction-workshop__image31.png)
-- [spicy-mint-1-and-2-introduction-workshop__image27.png](../assets/spicy-mint-1-and-2-introduction-workshop__image27.png)
-- [spicy-mint-3-release-deck__image57.png](../assets/spicy-mint-3-release-deck__image57.png)
-- [spicy-mint-1-and-2-introduction-workshop__image32.png](../assets/spicy-mint-1-and-2-introduction-workshop__image32.png)
-
 # External links found in the source
 
 - https://lucid.app/lucidspark/7344b9e2-0a7f-482a-a776-a2e8b4caa3ce/edit?beaconFlowId=7726C6962726FDFC&invitationId=inv_54a8a588-5fbe-4b26-90e4-607d38cec359&page=0_0#

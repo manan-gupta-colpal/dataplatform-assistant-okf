@@ -656,41 +656,6 @@ Docs: DOMO Naming Convention Best Practises
 
 Thank you!
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [spicy-mint-3-release-deck__image48.png](../assets/spicy-mint-3-release-deck__image48.png)
-- [spicy-mint-3-release-deck__image43.jpg](../assets/spicy-mint-3-release-deck__image43.jpg)
-- [spicy-mint-5-release-deck__image8.jpg](../assets/spicy-mint-5-release-deck__image8.jpg)
-- [spicy-mint-3-release-deck__image46.png](../assets/spicy-mint-3-release-deck__image46.png)
-- [spicy-mint-4-release-deck__image1.png](../assets/spicy-mint-4-release-deck__image1.png)
-- [spicy-mint-3-release-deck__image21.png](../assets/spicy-mint-3-release-deck__image21.png)
-- [spicy-mint-3-release-deck__image6.png](../assets/spicy-mint-3-release-deck__image6.png)
-- [spicy-mint-3-release-deck__image24.png](../assets/spicy-mint-3-release-deck__image24.png)
-- [spicy-mint-3-release-deck__image11.png](../assets/spicy-mint-3-release-deck__image11.png)
-- [spicy-mint-3-release-deck__image37.png](../assets/spicy-mint-3-release-deck__image37.png)
-- [spicy-mint-3-release-deck__image19.png](../assets/spicy-mint-3-release-deck__image19.png)
-- [spicy-mint-3-release-deck__image5.png](../assets/spicy-mint-3-release-deck__image5.png)
-- [spicy-mint-3-release-deck__image54.png](../assets/spicy-mint-3-release-deck__image54.png)
-- [spicy-mint-3-release-deck__image23.png](../assets/spicy-mint-3-release-deck__image23.png)
-- [spicy-mint-3-release-deck__image49.png](../assets/spicy-mint-3-release-deck__image49.png)
-- [spicy-mint-3-release-deck__image51.png](../assets/spicy-mint-3-release-deck__image51.png)
-- [spicy-mint-3-release-deck__image42.png](../assets/spicy-mint-3-release-deck__image42.png)
-- [spicy-mint-3-release-deck__image50.png](../assets/spicy-mint-3-release-deck__image50.png)
-- [spicy-mint-3-release-deck__image35.png](../assets/spicy-mint-3-release-deck__image35.png)
-- [spicy-mint-3-release-deck__image55.jpg](../assets/spicy-mint-3-release-deck__image55.jpg)
-- [spicy-mint-3-release-deck__image52.png](../assets/spicy-mint-3-release-deck__image52.png)
-- [spicy-mint-3-release-deck__image33.png](../assets/spicy-mint-3-release-deck__image33.png)
-- [spicy-mint-3-release-deck__image25.png](../assets/spicy-mint-3-release-deck__image25.png)
-- [spicy-mint-3-release-deck__image58.png](../assets/spicy-mint-3-release-deck__image58.png)
-- [spicy-mint-3-release-deck__image1.png](../assets/spicy-mint-3-release-deck__image1.png)
-- [spicy-mint-3-release-deck__image45.png](../assets/spicy-mint-3-release-deck__image45.png)
-- [spicy-mint-3-release-deck__image28.png](../assets/spicy-mint-3-release-deck__image28.png)
-- [spicy-mint-3-release-deck__image57.png](../assets/spicy-mint-3-release-deck__image57.png)
-- [spicy-mint-3-release-deck__image44.png](../assets/spicy-mint-3-release-deck__image44.png)
-- [spicy-mint-3-release-deck__image32.png](../assets/spicy-mint-3-release-deck__image32.png)
-
 # External links found in the source
 
 - https://docs.google.com/presentation/d/1U7OHonUilIWMCWAjV1YJoyTcJc5J8L40JEClM0iRIWo/edit?slide=id.g35dd54448f0_2_59#slide=id.g35dd54448f0_2_59

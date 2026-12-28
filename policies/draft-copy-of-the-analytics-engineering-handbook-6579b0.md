@@ -911,12 +911,6 @@ A section has been added outlining the Data Platforms support model.
 
 | Contact | Domain repository owner can be found in each repository’s CODEOWNER file under .github/ | Support Form Email | Email |
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [airflow-standards-and-best-practices__image8.png](../assets/airflow-standards-and-best-practices__image8.png)
-
 # External links found in the source
 
 - https://docs.google.com/document/d/1SDOjjIl0gso8HZtReMFzvdpVBgZlC9HtJ0NaYrQqaFs/edit?tab=t.0

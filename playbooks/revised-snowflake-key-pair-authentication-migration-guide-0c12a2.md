@@ -272,19 +272,6 @@ Removed: The original "Objective" section was removed, and its key points were m
 
 Added: The revised guide adds small but important steps missed in the original, like "Fork the Repository".
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [revised-snowflake-key-pair-authentication-migration-guide__image4.png](../assets/revised-snowflake-key-pair-authentication-migration-guide__image4.png)
-- [revised-snowflake-key-pair-authentication-migration-guide__image8.png](../assets/revised-snowflake-key-pair-authentication-migration-guide__image8.png)
-- [revised-snowflake-key-pair-authentication-migration-guide__image11.png](../assets/revised-snowflake-key-pair-authentication-migration-guide__image11.png)
-- [revised-snowflake-key-pair-authentication-migration-guide__image5.png](../assets/revised-snowflake-key-pair-authentication-migration-guide__image5.png)
-- [revised-snowflake-key-pair-authentication-migration-guide__image12.png](../assets/revised-snowflake-key-pair-authentication-migration-guide__image12.png)
-- [revised-snowflake-key-pair-authentication-migration-guide__image2.png](../assets/revised-snowflake-key-pair-authentication-migration-guide__image2.png)
-- [revised-snowflake-key-pair-authentication-migration-guide__image10.png](../assets/revised-snowflake-key-pair-authentication-migration-guide__image10.png)
-- [revised-snowflake-key-pair-authentication-migration-guide__image7.png](../assets/revised-snowflake-key-pair-authentication-migration-guide__image7.png)
-
 # External links found in the source
 
 - https://github.com/colpal/sf-analytics/tree/feature/kp2/terraform

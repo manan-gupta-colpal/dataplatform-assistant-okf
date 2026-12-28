@@ -238,15 +238,6 @@ Work closely with the domain owner and other sub-domain owners to ensure cohesiv
 
 What are Domain and Sub-Domain Owners?
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [cp-data-architecture-overview__image4.png](../assets/cp-data-architecture-overview__image4.png)
-- [cp-data-architecture-overview__image6.png](../assets/cp-data-architecture-overview__image6.png)
-- [cp-data-architecture-overview__image11.png](../assets/cp-data-architecture-overview__image11.png)
-- [cp-data-architecture-overview__image5.png](../assets/cp-data-architecture-overview__image5.png)
-- [cp-data-architecture-overview__image14.png](../assets/cp-data-architecture-overview__image14.png)
 # Image descriptions
 
 Plain-language text transcribed or described from extracted media so agents can use the visuals without opening the binary files.

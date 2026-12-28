@@ -1,8 +1,8 @@
 # Conversion playbook (no committed scripts)
 
 Private INPUT directory for originals (tracking only; never mention in output):
-the folder named by convention next to the bundle root that holds `.docx` /
-`.pptx` / `.xlsx` binaries. Agents must not link or list it.
+the folder next to the bundle root that holds `.docx` / `.pptx` / `.xlsx`
+binaries. Agents must not link or list it.
 
 ## Slug
 
@@ -38,10 +38,12 @@ Also: `archived` / `old_don_t_use` → tag `archived`; `draft` → tag `draft`.
 - **XLSX:** per sheet `## Sheet: Name`; first non-empty row as header; cap ~200
   rows per sheet with a truncation note.
 
-## Extract media (optional)
+## Images
 
-From the OpenXML zip, copy `*/media/*` files (skip tiny &lt;32 bytes) to
-`assets/<slug>__<media-filename>`.
+Extract OpenXML `*/media/*` only to a **temporary** location. Describe each
+image in plain language (vision and/or OCR). Write those descriptions into the
+concept under `# Image descriptions`. **Delete the temp media** — do not commit
+an `assets/` folder or `# Extracted assets` link lists.
 
 ## Concept frontmatter shape
 
@@ -64,10 +66,9 @@ sources:
 
 1. One-line intro + footnote to `sources[].id`
 2. `# Content` — extracted text (truncate huge bodies ~120k chars with a note)
-3. `# Extracted assets` — bullet links if any media
-4. `# External links found in the source` — if any hyperlinks in the package
-5. `# Image descriptions` — after vision/OCR; one `## <basename>` per asset
-6. Footnote definition `[^src-…]: <filename>`
+3. `# External links found in the source` — if any hyperlinks in the package
+4. `# Image descriptions` — plain-language sections only (no binary links)
+5. Footnote definition `[^src-…]: <filename>`
 
 ## Root index frontmatter
 
@@ -79,6 +80,5 @@ description: "OKF v0.3 bundle for CP data-platform standards, playbooks, and ref
 ---
 ```
 
-Do not list private archive folders. Link `policies/`, `playbooks/`,
-`references/`, and optionally note that `assets/` exists with descriptions
-baked into concepts.
+Link only `policies/`, `playbooks/`, and `references/`. Do not list private
+archives or `assets/`.

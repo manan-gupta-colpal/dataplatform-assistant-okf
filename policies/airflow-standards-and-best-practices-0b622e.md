@@ -923,16 +923,6 @@ n/a
 
 | Screenshot(s) of GCP Metrics Explorer tool in the event that you need custom resource configurations | ✅ | ✅ |
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
-- [airflow-standards-and-best-practices__image4.png](../assets/airflow-standards-and-best-practices__image4.png)
-- [airflow-standards-and-best-practices__image6.png](../assets/airflow-standards-and-best-practices__image6.png)
-- [airflow-standards-and-best-practices__image8.png](../assets/airflow-standards-and-best-practices__image8.png)
-- [airflow-standards-and-best-practices__image11.png](../assets/airflow-standards-and-best-practices__image11.png)
-- [airflow-standards-and-best-practices__image5.png](../assets/airflow-standards-and-best-practices__image5.png)
-- [airflow-standards-and-best-practices__image9.png](../assets/airflow-standards-and-best-practices__image9.png)
 # External links found in the source
 
 - https://github.com/apache/airflow?tab=readme-ov-file#apache-airflow

@@ -112,8 +112,4 @@ user_names = [
 
 | 8 | grant-account-role/ | <domain>-lab-<id>-contributor--<id>-users.tf | Grants the contributor role to the lab user list |
 
-# Extracted assets
-
-Media files pulled from the OpenXML package (`word/media`, `ppt/media`, or `xl/media`). Plain-language descriptions of these images are added under `# Image descriptions` after vision conversion.
-
 [^src-b8efbd]: New Lab Provisioning.docx
