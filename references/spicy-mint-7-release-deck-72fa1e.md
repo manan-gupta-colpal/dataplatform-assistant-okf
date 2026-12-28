@@ -6,11 +6,11 @@ tags: [spicy-mint, presentation]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-72fa1e
-    resource: "file://source-documents/Spicy Mint 7 Release Deck.pptx"
+    resource: "office://Spicy Mint 7 Release Deck.pptx"
     title: "Spicy Mint 7 Release Deck.pptx"
 ---
 
-This concept was extracted from the source Office document `Spicy Mint 7 Release Deck.pptx` in `source-documents/`.[^src-72fa1e]
+This concept was extracted from the source Office document `Spicy Mint 7 Release Deck.pptx`.[^src-72fa1e]
 
 # Content
 

@@ -6,11 +6,11 @@ tags: [playbook]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-446fb0
-    resource: "file://source-documents/Analytics Environment Setup Guide.docx"
+    resource: "office://Analytics Environment Setup Guide.docx"
     title: "Analytics Environment Setup Guide.docx"
 ---
 
-This concept was extracted from the source Office document `Analytics Environment Setup Guide.docx` in `source-documents/`.[^src-446fb0]
+This concept was extracted from the source Office document `Analytics Environment Setup Guide.docx`.[^src-446fb0]
 
 # Content
 

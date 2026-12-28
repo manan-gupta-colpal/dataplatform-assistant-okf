@@ -7,11 +7,11 @@ generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 status: deprecated
 sources:
   - id: src-2cfb6d
-    resource: "file://source-documents/Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx"
+    resource: "office://Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx"
     title: "Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx"
 ---
 
-This concept was extracted from the source Office document `Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx` in `source-documents/`.[^src-2cfb6d]
+This concept was extracted from the source Office document `Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx`.[^src-2cfb6d]
 
 This source is marked archived or superseded in its filename; treat it as historical.
 

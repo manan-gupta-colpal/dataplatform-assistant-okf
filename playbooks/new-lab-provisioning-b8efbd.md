@@ -6,11 +6,11 @@ tags: [playbook]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-b8efbd
-    resource: "file://source-documents/New Lab Provisioning.docx"
+    resource: "office://New Lab Provisioning.docx"
     title: "New Lab Provisioning.docx"
 ---
 
-This concept was extracted from the source Office document `New Lab Provisioning.docx` in `source-documents/`.[^src-b8efbd]
+This concept was extracted from the source Office document `New Lab Provisioning.docx`.[^src-b8efbd]
 
 # Content
 

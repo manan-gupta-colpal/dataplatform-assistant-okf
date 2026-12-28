@@ -6,11 +6,11 @@ tags: [policy, standard]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-7fce2d
-    resource: "file://source-documents/RAW Layer Standards.docx"
+    resource: "office://RAW Layer Standards.docx"
     title: "RAW Layer Standards.docx"
 ---
 
-This concept was extracted from the source Office document `RAW Layer Standards.docx` in `source-documents/`.[^src-7fce2d]
+This concept was extracted from the source Office document `RAW Layer Standards.docx`.[^src-7fce2d]
 
 # Content
 

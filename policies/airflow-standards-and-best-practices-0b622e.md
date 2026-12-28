@@ -6,11 +6,11 @@ tags: [policy, standard]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-0b622e
-    resource: "file://source-documents/Airflow Standards & Best Practices.docx"
+    resource: "office://Airflow Standards & Best Practices.docx"
     title: "Airflow Standards & Best Practices.docx"
 ---
 
-This concept was extracted from the source Office document `Airflow Standards & Best Practices.docx` in `source-documents/`.[^src-0b622e]
+This concept was extracted from the source Office document `Airflow Standards & Best Practices.docx`.[^src-0b622e]
 
 # Content
 

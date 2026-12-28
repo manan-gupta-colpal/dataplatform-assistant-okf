@@ -6,11 +6,11 @@ tags: [reference]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-cf0a73
-    resource: "file://source-documents/New Data Architecture Overview.docx"
+    resource: "office://New Data Architecture Overview.docx"
     title: "New Data Architecture Overview.docx"
 ---
 
-This concept was extracted from the source Office document `New Data Architecture Overview.docx` in `source-documents/`.[^src-cf0a73]
+This concept was extracted from the source Office document `New Data Architecture Overview.docx`.[^src-cf0a73]
 
 # Content
 

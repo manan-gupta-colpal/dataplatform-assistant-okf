@@ -6,11 +6,11 @@ tags: [reference]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-95c47a
-    resource: "file://source-documents/Analyst Usage.xlsx"
+    resource: "office://Analyst Usage.xlsx"
     title: "Analyst Usage.xlsx"
 ---
 
-This concept was extracted from the source Office document `Analyst Usage.xlsx` in `source-documents/`.[^src-95c47a]
+This concept was extracted from the source Office document `Analyst Usage.xlsx`.[^src-95c47a]
 
 # Content
 

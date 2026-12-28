@@ -6,11 +6,11 @@ tags: [reference]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-04d484
-    resource: "file://source-documents/Project Evaluator Rules.xlsx"
+    resource: "office://Project Evaluator Rules.xlsx"
     title: "Project Evaluator Rules.xlsx"
 ---
 
-This concept was extracted from the source Office document `Project Evaluator Rules.xlsx` in `source-documents/`.[^src-04d484]
+This concept was extracted from the source Office document `Project Evaluator Rules.xlsx`.[^src-04d484]
 
 # Content
 

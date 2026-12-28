@@ -6,11 +6,11 @@ tags: [playbook]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-1cd950
-    resource: "file://source-documents/Data Platform Access and Roles.docx"
+    resource: "office://Data Platform Access and Roles.docx"
     title: "Data Platform Access and Roles.docx"
 ---
 
-This concept was extracted from the source Office document `Data Platform Access and Roles.docx` in `source-documents/`.[^src-1cd950]
+This concept was extracted from the source Office document `Data Platform Access and Roles.docx`.[^src-1cd950]
 
 # Content
 

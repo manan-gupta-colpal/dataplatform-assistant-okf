@@ -6,11 +6,11 @@ tags: [policy, standard]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-d28026
-    resource: "file://source-documents/Technology Selection Standard- Snowflake EDW vs.docx"
+    resource: "office://Technology Selection Standard- Snowflake EDW vs.docx"
     title: "Technology Selection Standard- Snowflake EDW vs.docx"
 ---
 
-This concept was extracted from the source Office document `Technology Selection Standard- Snowflake EDW vs.docx` in `source-documents/`.[^src-d28026]
+This concept was extracted from the source Office document `Technology Selection Standard- Snowflake EDW vs.docx`.[^src-d28026]
 
 # Content
 

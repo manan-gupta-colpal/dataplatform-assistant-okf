@@ -6,11 +6,11 @@ tags: [playbook]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-118d16
-    resource: "file://source-documents/Prerequisites-snowflake-bigquery-cloud-function.docx"
+    resource: "office://Prerequisites-snowflake-bigquery-cloud-function.docx"
     title: "Prerequisites-snowflake-bigquery-cloud-function.docx"
 ---
 
-This concept was extracted from the source Office document `Prerequisites-snowflake-bigquery-cloud-function.docx` in `source-documents/`.[^src-118d16]
+This concept was extracted from the source Office document `Prerequisites-snowflake-bigquery-cloud-function.docx`.[^src-118d16]
 
 # Content
 

@@ -6,11 +6,11 @@ tags: [policy, standard]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-b2c4dc
-    resource: "file://source-documents/The Analytics Engineering Handbook_.docx"
+    resource: "office://The Analytics Engineering Handbook_.docx"
     title: "The Analytics Engineering Handbook_.docx"
 ---
 
-This concept was extracted from the source Office document `The Analytics Engineering Handbook_.docx` in `source-documents/`.[^src-b2c4dc]
+This concept was extracted from the source Office document `The Analytics Engineering Handbook_.docx`.[^src-b2c4dc]
 
 # Content
 

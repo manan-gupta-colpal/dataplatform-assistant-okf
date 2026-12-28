@@ -6,11 +6,11 @@ tags: [reference]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-c7b429
-    resource: "file://source-documents/Data Platforms Standards Index.docx"
+    resource: "office://Data Platforms Standards Index.docx"
     title: "Data Platforms Standards Index.docx"
 ---
 
-This concept was extracted from the source Office document `Data Platforms Standards Index.docx` in `source-documents/`.[^src-c7b429]
+This concept was extracted from the source Office document `Data Platforms Standards Index.docx`.[^src-c7b429]
 
 # Content
 

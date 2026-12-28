@@ -6,11 +6,11 @@ tags: [reference]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-122ffc
-    resource: "file://source-documents/Data Dictionary - Enterprise Common Column Naming Standards.xlsx"
+    resource: "office://Data Dictionary - Enterprise Common Column Naming Standards.xlsx"
     title: "Data Dictionary - Enterprise Common Column Naming Standards.xlsx"
 ---
 
-This concept was extracted from the source Office document `Data Dictionary - Enterprise Common Column Naming Standards.xlsx` in `source-documents/`.[^src-122ffc]
+This concept was extracted from the source Office document `Data Dictionary - Enterprise Common Column Naming Standards.xlsx`.[^src-122ffc]
 
 # Content
 

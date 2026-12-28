@@ -7,11 +7,11 @@ generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 status: draft
 sources:
   - id: src-6579b0
-    resource: "file://source-documents/Draft Copy of The Analytics Engineering Handbook_.docx"
+    resource: "office://Draft Copy of The Analytics Engineering Handbook_.docx"
     title: "Draft Copy of The Analytics Engineering Handbook_.docx"
 ---
 
-This concept was extracted from the source Office document `Draft Copy of The Analytics Engineering Handbook_.docx` in `source-documents/`.[^src-6579b0]
+This concept was extracted from the source Office document `Draft Copy of The Analytics Engineering Handbook_.docx`.[^src-6579b0]
 
 This source is a draft or template; content may be incomplete.
 

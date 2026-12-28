@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert Office documents in ./source-documents into an OKF v0.3 bundle at repo root.
+"""Convert Office documents from the private INPUT archive into an OKF v0.3 bundle at repo root.
 
 Conformance target (from https://github.com/open-knowledge-format/open-knowledge-format):
   - SPEC.md §3 bundle structure, §4 concept frontmatter, §5 provenance/trust/lifecycle, §8 index.md
@@ -28,7 +28,7 @@ OUTPUT = ROOT
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 ACTOR = "cursor/composer"
 
-# Bundle dirs we own; never wipe source-documents, tools, .cursor, .git, etc.
+# Bundle dirs we own; never wipe INPUT archive, tools, .cursor, .git, etc.
 BUNDLE_DIRS = ("policies", "playbooks", "references", "assets")
 BUNDLE_ROOT_FILES = ("index.md",)
 
@@ -269,14 +269,14 @@ def write_concept(
         fm.append(f"status: {status}")
     fm.append("sources:")
     fm.append(f"  - id: {source_id}")
-    fm.append(f"    resource: {yaml_quote('file://source-documents/' + source_name)}")
+    fm.append(f"    resource: {yaml_quote('office://' + source_name)}")
     fm.append(f"    title: {yaml_quote(source_name)}")
     fm.append("---")
     fm.append("")
 
     intro = (
         f"This concept was extracted from the source Office document "
-        f"`{source_name}` in `source-documents/`.[^{source_id}]\n"
+        f"`{source_name}`.[^{source_id}]\n"
     )
     if status == "deprecated":
         intro += "\nThis source is marked archived or superseded in its filename; treat it as historical.\n"
@@ -410,8 +410,8 @@ def main() -> None:
         "references": "References",
     }
     dir_blurbs = {
-        "policies": "Standards, handbooks, and policy documents extracted from source-documents.",
-        "playbooks": "Procedures, setup guides, and migration playbooks extracted from source-documents.",
+        "policies": "Standards, handbooks, and policy documents extracted from the original Office materials.",
+        "playbooks": "Procedures, setup guides, and migration playbooks extracted from the original Office materials.",
         "references": "Architecture overviews, decks, dictionaries, and other reference material.",
     }
 
@@ -426,12 +426,12 @@ def main() -> None:
         "---",
         'okf_version: "0.3"',
         'title: "Data Platform Assistant Knowledge"',
-        'description: "OKF v0.3 bundle for CP data-platform standards, playbooks, and references, generated from Office documents in source-documents/ with image text descriptions embedded in concept Markdown."',
+        'description: "OKF v0.3 bundle for CP data-platform standards, playbooks, and references, generated from Office documents with image text descriptions embedded in concept Markdown."',
         "---",
         "",
         "# Data Platform Assistant Knowledge",
         "",
-        "Open Knowledge Format v0.3 bundle. Original Office files live in [`source-documents/`](source-documents/).",
+        "Open Knowledge Format v0.3 bundle for CP data-platform knowledge.",
         "Concepts are Markdown with YAML frontmatter under `policies/`, `playbooks/`, and `references/`.",
         "",
     ]
@@ -442,9 +442,6 @@ def main() -> None:
         root.append(
             "* `assets/` - Media extracted from OpenXML packages; described in concept `# Image descriptions` sections."
         )
-    root.append(
-        "* `source-documents/` - Original `.docx` / `.pptx` / `.xlsx` inputs (not Markdown)."
-    )
     root.append("")
     (OUTPUT / "index.md").write_text("\n".join(root), encoding="utf-8")
 

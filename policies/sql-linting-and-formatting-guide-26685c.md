@@ -6,11 +6,11 @@ tags: [policy, standard]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-26685c
-    resource: "file://source-documents/SQL Linting and Formatting Guide.docx"
+    resource: "office://SQL Linting and Formatting Guide.docx"
     title: "SQL Linting and Formatting Guide.docx"
 ---
 
-This concept was extracted from the source Office document `SQL Linting and Formatting Guide.docx` in `source-documents/`.[^src-26685c]
+This concept was extracted from the source Office document `SQL Linting and Formatting Guide.docx`.[^src-26685c]
 
 # Content
 

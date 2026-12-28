@@ -6,11 +6,11 @@ tags: [playbook]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-85c37d
-    resource: "file://source-documents/Upgrading to Centralized Dockerfile Deployments.docx"
+    resource: "office://Upgrading to Centralized Dockerfile Deployments.docx"
     title: "Upgrading to Centralized Dockerfile Deployments.docx"
 ---
 
-This concept was extracted from the source Office document `Upgrading to Centralized Dockerfile Deployments.docx` in `source-documents/`.[^src-85c37d]
+This concept was extracted from the source Office document `Upgrading to Centralized Dockerfile Deployments.docx`.[^src-85c37d]
 
 # Content
 

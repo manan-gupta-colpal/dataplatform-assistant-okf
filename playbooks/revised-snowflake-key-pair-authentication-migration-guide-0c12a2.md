@@ -6,11 +6,11 @@ tags: [playbook]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-0c12a2
-    resource: "file://source-documents/(Revised)  Snowflake Key-pair Authentication Migration Guide.docx"
+    resource: "office://(Revised)  Snowflake Key-pair Authentication Migration Guide.docx"
     title: "(Revised)  Snowflake Key-pair Authentication Migration Guide.docx"
 ---
 
-This concept was extracted from the source Office document `(Revised)  Snowflake Key-pair Authentication Migration Guide.docx` in `source-documents/`.[^src-0c12a2]
+This concept was extracted from the source Office document `(Revised)  Snowflake Key-pair Authentication Migration Guide.docx`.[^src-0c12a2]
 
 # Content
 

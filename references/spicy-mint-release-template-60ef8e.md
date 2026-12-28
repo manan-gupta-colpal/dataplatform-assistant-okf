@@ -7,11 +7,11 @@ generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 status: draft
 sources:
   - id: src-60ef8e
-    resource: "file://source-documents/Spicy Mint Release Template.pptx"
+    resource: "office://Spicy Mint Release Template.pptx"
     title: "Spicy Mint Release Template.pptx"
 ---
 
-This concept was extracted from the source Office document `Spicy Mint Release Template.pptx` in `source-documents/`.[^src-60ef8e]
+This concept was extracted from the source Office document `Spicy Mint Release Template.pptx`.[^src-60ef8e]
 
 This source is a draft or template; content may be incomplete.
 

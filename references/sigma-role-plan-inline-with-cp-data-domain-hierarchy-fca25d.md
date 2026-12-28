@@ -6,11 +6,11 @@ tags: [reference]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-fca25d
-    resource: "file://source-documents/SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx"
+    resource: "office://SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx"
     title: "SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx"
 ---
 
-This concept was extracted from the source Office document `SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx` in `source-documents/`.[^src-fca25d]
+This concept was extracted from the source Office document `SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx`.[^src-fca25d]
 
 # Content
 

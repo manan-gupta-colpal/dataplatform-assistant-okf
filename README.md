@@ -2,7 +2,7 @@
 
 OKF v0.3 knowledge bundle for Colgate data-platform standards, playbooks, and references.
 
-Original Office files live in [`source-documents/`](source-documents/). Concept Markdown (with YAML frontmatter) is under `policies/`, `playbooks/`, and `references/`. Extracted diagrams and screenshots are in `assets/`, with plain-language `# Image descriptions` sections inside the related Markdown files.
+Concept Markdown (with YAML frontmatter) lives under `policies/`, `playbooks/`, and `references/`. Extracted diagrams and screenshots are in `assets/`, with plain-language `# Image descriptions` sections inside the related Markdown files.
 
 This bundle intentionally has **no `log.md`**.
 

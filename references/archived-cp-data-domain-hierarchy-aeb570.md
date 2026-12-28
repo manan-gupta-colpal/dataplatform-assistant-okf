@@ -7,11 +7,11 @@ generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 status: deprecated
 sources:
   - id: src-aeb570
-    resource: "file://source-documents/(Archived) CP Data Domain Hierarchy.xlsx"
+    resource: "office://(Archived) CP Data Domain Hierarchy.xlsx"
     title: "(Archived) CP Data Domain Hierarchy.xlsx"
 ---
 
-This concept was extracted from the source Office document `(Archived) CP Data Domain Hierarchy.xlsx` in `source-documents/`.[^src-aeb570]
+This concept was extracted from the source Office document `(Archived) CP Data Domain Hierarchy.xlsx`.[^src-aeb570]
 
 This source is marked archived or superseded in its filename; treat it as historical.
 

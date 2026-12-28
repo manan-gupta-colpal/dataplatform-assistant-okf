@@ -6,11 +6,11 @@ tags: [reference]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-195d37
-    resource: "file://source-documents/CP Data Architecture Overview.pptx"
+    resource: "office://CP Data Architecture Overview.pptx"
     title: "CP Data Architecture Overview.pptx"
 ---
 
-This concept was extracted from the source Office document `CP Data Architecture Overview.pptx` in `source-documents/`.[^src-195d37]
+This concept was extracted from the source Office document `CP Data Architecture Overview.pptx`.[^src-195d37]
 
 # Content
 

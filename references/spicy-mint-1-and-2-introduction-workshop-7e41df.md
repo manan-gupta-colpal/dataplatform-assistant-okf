@@ -6,11 +6,11 @@ tags: [spicy-mint, presentation]
 generated: { by: "cursor/composer", at: "2026-12-28T10:57:11Z" }
 sources:
   - id: src-7e41df
-    resource: "file://source-documents/Spicy Mint (1&2) Introduction Workshop.pptx"
+    resource: "office://Spicy Mint (1&2) Introduction Workshop.pptx"
     title: "Spicy Mint (1&2) Introduction Workshop.pptx"
 ---
 
-This concept was extracted from the source Office document `Spicy Mint (1&2) Introduction Workshop.pptx` in `source-documents/`.[^src-7e41df]
+This concept was extracted from the source Office document `Spicy Mint (1&2) Introduction Workshop.pptx`.[^src-7e41df]
 
 # Content
 
