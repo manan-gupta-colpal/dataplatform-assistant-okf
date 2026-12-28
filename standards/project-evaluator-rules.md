@@ -3,13 +3,8 @@ type: Reference
 title: "Project Evaluator Rules"
 description: "Rules used to evaluate data projects."
 tags: [standards, evaluator]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-edd389
-    resource: "office://Project Evaluator Rules.xlsx"
-    title: "Project Evaluator Rules.xlsx"
 ---
-This concept covers **Project Evaluator Rules**. Knowledge is grouped by topic (not by source document).[^src-edd389]
+This concept covers **Project Evaluator Rules**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -57,6 +52,6 @@ This concept covers **Project Evaluator Rules**. Knowledge is grouped by topic (
 - https://medium.com/@kennethrmiller/automating-dbt-exposure-creation-9a3f9f965fb7
 - https://dbt-labs.github.io/dbt-project-evaluator/0.8/rules/structure/
 
-[^src-04d484]: Project Evaluator Rules.xlsx
+: Project Evaluator Rules.xlsx
 
-[^src-edd389]: Project Evaluator Rules.xlsx
+: Project Evaluator Rules.xlsx

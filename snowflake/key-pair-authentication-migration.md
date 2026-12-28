@@ -3,13 +3,8 @@ type: Playbook
 title: "Snowflake Key-pair Authentication Migration"
 description: "Migrate Snowflake auth from passwords to key-pair / Vault-backed credentials."
 tags: [snowflake, auth, vault, playbook]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-fe625a
-    resource: "office://(Revised)  Snowflake Key-pair Authentication Migration Guide.docx"
-    title: "(Revised)  Snowflake Key-pair Authentication Migration Guide.docx"
 ---
-This concept covers **Snowflake Key-pair Authentication Migration**. Knowledge is grouped by topic (not by source document).[^src-fe625a]
+This concept covers **Snowflake Key-pair Authentication Migration**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -27,7 +22,7 @@ This guide details the procedure for migrating all domain-repo service users fro
 
 Please read this document thoroughly and coordinate with your repo owners and application developers to apply these changes.
 
-For more background on these changes : See the Snowflake Doc: Strong authentication for new users.
+For more background on these changes: See the Snowflake Doc: Strong authentication for new users.
 
 ### 📋 Action Summary
 
@@ -43,7 +38,7 @@ Test and Upgrade Terraform: Update Terraform configurations for Snowflake and Ai
 
 Test and Upgrade Airflow: Migrate DAGs and containers to support the new method.
 
-Update custom containers : Apply key-pair changes to the custom container builds..
+Update custom containers: Apply key-pair changes to the custom container builds..
 
 Final Merging & Validation: Merge all PRs and validate the changes.
 
@@ -93,7 +88,7 @@ How this works: We updated dbt-common to recognize both SF_VAULT_PATH (old) and 
 
 Create Feature Branch: Create a new branch in your project repository for these changes.
 
-Update .github/workflows/deploy-dbt.yaml:
+Update.github/workflows/deploy-dbt.yaml:
 
 Replace your existing dbt-common version with the latest release, v1.7:
 
@@ -131,7 +126,7 @@ Merge PR and validate deployment run.
 
 ### Step 3. Testing and Migrating Terraform workflows to KP.
 
-Note :
+Note:
 
 Check your terraform provider version in the terraform/main.tf file in your               repo.
 
@@ -141,7 +136,7 @@ For versions between 0.73 to 0.100.0 use ‘JWT’ as the authenticator paramete
 
 For version <=0.72 or providers sourced from chanzuckerberg/snowflake, remove the authenticator parameter altogether.
 
-For those who are still using the old chanzuckerberg/snowflake version , we recommend that you upgrade to Snowflake-Labs/snowflake minimum version (0.73).
+For those who are still using the old chanzuckerberg/snowflake version, we recommend that you upgrade to Snowflake-Labs/snowflake minimum version (0.73).
 
 In terraform/module_snowflake.tf file make changes in 2 places as below
 
@@ -183,7 +178,7 @@ All terraform related workflows are also to be replaced to use private key vault
 
 This final step involves migrating your Airflow DAGs and containers. This will require coordination between repo owners and developers.
 
-Repo admins to add new airflow variable to their respective airflow namespaces as below . This is a prerequisite to any of the other steps to be followed for dag changes.
+Repo admins to add new airflow variable to their respective airflow namespaces as below. This is a prerequisite to any of the other steps to be followed for dag changes.
 
 ### Step 5: a Manual DAG & Container Updates
 
@@ -193,23 +188,23 @@ DAG Annotations: You must manually change your annotations to no longer use a pa
 
 DAG Arguments: Change your arguments to be keypair instead of password, and target sf_keypair instead of dev.
 
-Example: . /vault/secrets/sf-key-pair && --target sf_keypair
+Example:. /vault/secrets/sf-key-pair && --target sf_keypair
 
 gcs_to_sf_v2 Migration (Required):
 
 The airflow-containers/gcs_to_sf_v2 container is NOT compatible with key-pair changes.
 
-You must migrate these DAGs to using for following documentation : airflow-containers/gcs_to_sf_v3
+You must migrate these DAGs to using for following documentation: airflow-containers/gcs_to_sf_v3
 
 When migrating to gcs_to_sf_v3, you must add the following line to the arguments in your DAG: '--sf_vault_path', '/vault/secrets/sf_key_pair.json'
 
 ### Step 5.b: Automated DAG Migration
 
-While you can configure DAGs manually using the new Key Pair variables for testing, if you have lots of DAGs that can be cumbersome. As a result, we have developed an automated workflow to migrate DAG annotation and configurations from username/password to key-pair all at once. To use it you must :
+While you can configure DAGs manually using the new Key Pair variables for testing, if you have lots of DAGs that can be cumbersome. As a result, we have developed an automated workflow to migrate DAG annotation and configurations from username/password to key-pair all at once. To use it you must:
 
-Enable Workflow: In ci/env_by_branch.sh, add your feature branch name to the case "$REF" in ... line.
+Enable Workflow: In ci/env_by_branch.sh, add your feature branch name to the case "$REF" in... line.
 
-Add Workflow File: Add the replace_dags.yaml workflow file to your .github/workflows/ folder. (Example:replace_dags.yaml )
+Add Workflow File: Add the replace_dags.yaml workflow file to your.github/workflows/ folder. (Example:replace_dags.yaml )
 
 Configure Workflow:
 
@@ -247,27 +242,27 @@ The "Revised" guide (Copy of...) is a major structural rewrite of the original (
 
 ### a. Structure and Flow
 
-Action Summary: The revised guide adds a new "Action Summary" checklist at the top so users can see the high-level plan .
+Action Summary: The revised guide adds a new "Action Summary" checklist at the top so users can see the high-level plan.
 
 Sequential Steps: It reorganizes all tasks into a clear, sequential "Step 1," "Step 2," etc., format, which the original guide lacked.
 
-Logical Grouping: Related tasks are now bundled. For example, all dbt and CI changes (deploy-dbt.yml, profiles.yml, ci/vars/{env}.env) are grouped into "Step 2" .
+Logical Grouping: Related tasks are now bundled. For example, all dbt and CI changes (deploy-dbt.yml, profiles.yml, ci/vars/{env}.env) are grouped into "Step 2".
 
 DAG Split: The complex DAG migration is split into two clearer parts: "Step 5.a: Manual Updates" and "Step 5.b: Automated Migration".
 
 ### b. Clarity and Content
 
-Direct Overview: The "Overview" is rewritten to immediately state the "Action Required" and the November 2025 deadline .
+Direct Overview: The "Overview" is rewritten to immediately state the "Action Required" and the November 2025 deadline.
 
-Context: It adds helpful context, like the "How this works" explanation for the dbt-common upgrade .bbb
+Context: It adds helpful context, like the "How this works" explanation for the dbt-common upgrade.bbb
 
-Variable Guidance: The revised guide provides updated guidance to add a new VAULT_SF_PATH_KP variable rather than updating the existing one in-place .
+Variable Guidance: The revised guide provides updated guidance to add a new VAULT_SF_PATH_KP variable rather than updating the existing one in-place.
 
-Prerequisites: Instructions are moved to be more logical. For example, adding the Airflow variable is now the first part of the Airflow step , and editing env_by_branch.sh is correctly placed with the automated DAG script it enables.
+Prerequisites: Instructions are moved to be more logical. For example, adding the Airflow variable is now the first part of the Airflow step, and editing env_by_branch.sh is correctly placed with the automated DAG script it enables.
 
 ### c. Additions/Removals
 
-Removed: The original "Objective" section was removed, and its key points were merged into the new "Overview" .
+Removed: The original "Objective" section was removed, and its key points were merged into the new "Overview".
 
 Added: The revised guide adds small but important steps missed in the original, like "Fork the Repository".
 
@@ -305,7 +300,7 @@ GitHub workflow dbt-testing/.github/workflows/deploy-dbt.yaml on branch feature/
 
 ## revised-snowflake-key-pair-authentication-migration-guide__image5.png
 
-Terraform auth-github/dbt-testing.tf module: source ../modules/auth-github, repository dbt-testing. policies include multiple database--snowflake-dev/prod--dbt-testing-* roles (deploy, starburst, sb-deploy, deploy-kp, ex-elt-cur/con, ex-deployment), gcp-sa--cp-saa-data-discovery-prd-dbt, gar--dbt-testing, team-data-platforms-infrastructure-read-only. Commit adds infra teams path to testing repo.
+Terraform auth-github/dbt-testing.tf module: source../modules/auth-github, repository dbt-testing. policies include multiple database--snowflake-dev/prod--dbt-testing-* roles (deploy, starburst, sb-deploy, deploy-kp, ex-elt-cur/con, ex-deployment), gcp-sa--cp-saa-data-discovery-prd-dbt, gar--dbt-testing, team-data-platforms-infrastructure-read-only. Commit adds infra teams path to testing repo.
 
 ## revised-snowflake-key-pair-authentication-migration-guide__image12.png
 
@@ -313,7 +308,7 @@ ci/vars/dev.env environment file: GCP project cp-aat-dev-gt-data-eng, namespace 
 
 ## revised-snowflake-key-pair-authentication-migration-guide__image2.png
 
-GitHub code view of Terraform file dev-dbt-testing.tf under vault/auth-kubernetes/.../shared-staging. Module dev-dbt-testing uses source ../../../modules/auth-kubernetes, backend local.backend, namespace dev-dbt-testing. policies array lists database--snowflake-dev-- entries: dbt-testing-deploy, -deploy-kp, -elt, -elt-kp, -starburst, -sb-deploy, ex-elt-cur, ex-elt-con, ex-ingestion. Commit note: switch from GIT to EX roles.
+GitHub code view of Terraform file dev-dbt-testing.tf under vault/auth-kubernetes/.../shared-staging. Module dev-dbt-testing uses source../../../modules/auth-kubernetes, backend local.backend, namespace dev-dbt-testing. policies array lists database--snowflake-dev-- entries: dbt-testing-deploy, -deploy-kp, -elt, -elt-kp, -starburst, -sb-deploy, ex-elt-cur, ex-elt-con, ex-ingestion. Commit note: switch from GIT to EX roles.
 
 ## revised-snowflake-key-pair-authentication-migration-guide__image10.png
 
@@ -323,6 +318,6 @@ dbt profiles.yml default profile with outputs dev (password via SF_PASSWORD) and
 
 Apache Airflow UI "Edit Variable" form. Key: VAULT-SF-PATH-KP. Val: snowflake-dev--sf-analytics-deploy-kp. Empty description field. Save button and standard Airflow nav (DAGs, Admin, etc.).
 
-[^src-0c12a2]: (Revised)  Snowflake Key-pair Authentication Migration Guide.docx
+: (Revised)  Snowflake Key-pair Authentication Migration Guide.docx
 
-[^src-fe625a]: (Revised)  Snowflake Key-pair Authentication Migration Guide.docx
+: (Revised)  Snowflake Key-pair Authentication Migration Guide.docx

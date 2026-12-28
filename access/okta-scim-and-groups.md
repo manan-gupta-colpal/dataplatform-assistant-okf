@@ -3,13 +3,8 @@ type: Reference
 title: "Okta SCIM and Group Mapping"
 description: "Okta SCIM provisioning and Okta groups mapped to Snowflake account roles."
 tags: [okta, scim, rbac, access]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-60416c
-    resource: "office://Spicy Mint (1&2) Introduction Workshop.pptx"
-    title: "Spicy Mint (1&2) Introduction Workshop.pptx"
 ---
-This concept groups **related** knowledge about Okta SCIM and Group Mapping. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-60416c]
+This concept groups **related** knowledge about Okta SCIM and Group Mapping. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Related concepts
 
@@ -113,4 +108,4 @@ New service accounts and Okta groups aligned to RBAC profiles in Snowflake
 
 SAP RAW, what is done differently?
 
-[^src-60416c]: Spicy Mint (1&2) Introduction Workshop.pptx
+: Spicy Mint (1&2) Introduction Workshop.pptx

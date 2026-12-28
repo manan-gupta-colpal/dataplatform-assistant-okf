@@ -3,13 +3,8 @@ type: Playbook
 title: "Data Visualization Support via Freshservice"
 description: "Domo and Sigma support requests are handled through Freshservice."
 tags: [sigma, domo, freshservice, support]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-cc8943
-    resource: "office://Spicy Mint 5 Release Deck.pptx"
-    title: "Spicy Mint 5 Release Deck.pptx"
 ---
-This concept groups **related** knowledge about Data Visualization Support via Freshservice. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-cc8943]
+This concept groups **related** knowledge about Data Visualization Support via Freshservice. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Content
 
@@ -45,4 +40,4 @@ Data Visualisation Support Summary
 
 Question or clarifications - Email dp_datavisualizationteam@colpal.com
 
-[^src-cc8943]: Spicy Mint 5 Release Deck.pptx
+: Spicy Mint 5 Release Deck.pptx

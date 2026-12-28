@@ -3,13 +3,8 @@ type: Policy
 title: "Technology Selection: Snowflake EDW"
 description: "When to use Snowflake EDW versus alternatives."
 tags: [snowflake, edw, policy]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-2e9b8a
-    resource: "office://Technology Selection Standard- Snowflake EDW vs.docx"
-    title: "Technology Selection Standard- Snowflake EDW vs.docx"
 ---
-This concept covers **Technology Selection: Snowflake EDW**. Knowledge is grouped by topic (not by source document).[^src-2e9b8a]
+This concept covers **Technology Selection: Snowflake EDW**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -48,6 +43,6 @@ Retail Account & Sales Hierarchies: Mapping Global Customer → National Banner 
 
 Shallow or Fixed-Depth BOMs / Kitting: Simple Variety Pack → Component SKUs or Finished Good → Primary Packaging + Bulk Product (1–2 levels deep). Batch SQL queries or materialized views in the EDW are faster and cheaper to maintain.
 
-[^src-d28026]: Technology Selection Standard- Snowflake EDW vs.docx
+: Technology Selection Standard- Snowflake EDW vs.docx
 
-[^src-2e9b8a]: Technology Selection Standard- Snowflake EDW vs.docx
+: Technology Selection Standard- Snowflake EDW vs.docx

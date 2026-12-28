@@ -3,14 +3,9 @@ type: Policy
 title: "Analytics Engineering Handbook (draft copy)"
 description: "Draft duplicate of the handbook; prefer analytics-engineering/handbook.md."
 tags: [dbt, draft, deprecated]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
 status: deprecated
-sources:
-  - id: src-673313
-    resource: "office://Draft Copy of The Analytics Engineering Handbook_.docx"
-    title: "Draft Copy of The Analytics Engineering Handbook_.docx"
 ---
-This concept covers **Analytics Engineering Handbook (draft copy)**. Knowledge is grouped by topic (not by source document).[^src-673313]
+This concept covers **Analytics Engineering Handbook (draft copy)**. Knowledge is grouped by topic (not by source document).
 
 This source is a draft or template; content may be incomplete.
 
@@ -172,7 +167,7 @@ Layer Prefix: int_
 
 (The primary transformation layer where complex business logic is applied to create enriched data models.)
 
-What it is: This is where complex business transformations are applied to the data, including joins, aggregations, and calculated fields. It is often the most complex,and least prescriptive layer of the dbt project. .
+What it is: This is where complex business transformations are applied to the data, including joins, aggregations, and calculated fields. It is often the most complex,and least prescriptive layer of the dbt project..
 
 What it does: It contains the bulk of the transformation logic needed to produce the final data mart from staging layer models.
 
@@ -602,7 +597,7 @@ Use underscores in column and table names; do not use special characters, spaces
 
 Lint your code before pushing it to Github.
 
-Do not commit .log files or user.yml files to the repository.
+Do not commit.log files or user.yml files to the repository.
 
 Readability: Always add a single new line before starting a new CTE, before a FROM statement, and after a config block to enhance readability.
 
@@ -747,7 +742,7 @@ For models in the public marts layer, documentation must be comprehensive. The s
 
 File Organization:
 
-The model's .yml configuration file (e.g., fct_orders.yml) must reside in the same folder as the model's .sql file.
+The model's.yml configuration file (e.g., fct_orders.yml) must reside in the same folder as the model's.sql file.
 
 Reusable documentation blocks must be written in a Markdown (.md) file (e.g., docs.md).
 
@@ -755,9 +750,9 @@ This Markdown documentation file must be placed in a metadata subdirectory.
 
 Documentation Strategy:
 
-For Reusable Concepts: For columns that appear in multiple models (e.g., customer_id, order_id), create a dedicated docs block in the .md file. In the .yml file, reference this block using the {{ doc("block_name") }} macro. This promotes consistency and reusability.
+For Reusable Concepts: For columns that appear in multiple models (e.g., customer_id, order_id), create a dedicated docs block in the.md file. In the.yml file, reference this block using the {{ doc("block_name") }} macro. This promotes consistency and reusability.
 
-For Specific Concepts: For columns whose definition is unique to the current model, write the description inline directly within the .yml file.
+For Specific Concepts: For columns whose definition is unique to the current model, write the description inline directly within the.yml file.
 
 Example:
 
@@ -788,7 +783,7 @@ The identifier for the customer associated with this order. This can be used to 
 
 
 
-Step 2: Create the model's .yml file in the main folder. This file references the docs blocks created in Step 1 and handles testing configuration.
+Step 2: Create the model's.yml file in the main folder. This file references the docs blocks created in Step 1 and handles testing configuration.
 
 Path: /models/curated/marts/finance/fct_orders.yml
 
@@ -908,7 +903,7 @@ A section has been added outlining the Data Platforms support model.
 
 | Description | Users of the Data Platform as well as domain repository owners have responsibility over the individual DBT model(s) they have authored and/or approved into their environment(s). This includes first-level troubleshooting such as investigating and resolving basic operational issues or errors in the platform. | The solution architecture team can offer advanced technical support to Tier 1 teams for more complex issues that require data platform expertise. Tier 2 will help analyze support requests to determine if they are truly platform related, and escalate to Tier 3 if appropriate. | Tier 3 support is for addressing systemic issues on the platform affecting multiple teams/domains. Once support requests reach this level, the goal will be to provide long-term remediation(s) and/or enhancement(s). |
 
-| Contact | Domain repository owner can be found in each repository’s CODEOWNER file under .github/ | Support Form Email | Email |
+| Contact | Domain repository owner can be found in each repository’s CODEOWNER file under.github/ | Support Form Email | Email |
 
 # External links found in the source
 
@@ -928,6 +923,6 @@ Plain-language text transcribed or described from extracted media so agents can 
 
 Flowchart titled "3-Tier Support Model Workflow" in three columns: Tier 1 (Data Delivery/Domain), Tier 2 (Data Platform Solution Architecture), Tier 3 (Data Platform/Enterprise Architecture). Tier 1: Issue Observed → check GCP/Airflow playbook → initial troubleshooting/DQ checks → decision to resolve (Monitor & Verify) or escalate (gather info → Tier 2). Tier 2: receives ingestion/delivery issues → deeper analysis → resolve (communicate to Tier 1) or escalate systemic issues to Tier 3. Tier 3: troubleshoot → strategic guidance → long-term/architectural fix → communicate and implement. Shapes: green start, blue steps, red decisions, black terminals; vertical escalation up tiers, feedback loops down.
 
-[^src-6579b0]: Draft Copy of The Analytics Engineering Handbook_.docx
+: Draft Copy of The Analytics Engineering Handbook_.docx
 
-[^src-673313]: Draft Copy of The Analytics Engineering Handbook_.docx
+: Draft Copy of The Analytics Engineering Handbook_.docx

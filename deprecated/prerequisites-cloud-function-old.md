@@ -3,14 +3,9 @@ type: Playbook
 title: "Prerequisites (deprecated)"
 description: "Superseded prerequisites guide; do not use."
 tags: [lab, deprecated]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
 status: deprecated
-sources:
-  - id: src-5e2fc7
-    resource: "office://Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx"
-    title: "Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx"
 ---
-This concept covers **Prerequisites (deprecated)**. Knowledge is grouped by topic (not by source document).[^src-5e2fc7]
+This concept covers **Prerequisites (deprecated)**. Knowledge is grouped by topic (not by source document).
 
 This source is marked archived or superseded in its filename; treat it as historical.
 
@@ -227,6 +222,6 @@ Once all prerequisites are met in Dev and Prod:
 - https://docs.google.com/document/d/1qPycTQbPfmQ-WdNZWBst0DXVa73LcW-kyHOQVNXWZ18/edit?usp=sharing
 - https://github.com/colpal/cloudeng-tf/pull/5592
 
-[^src-2cfb6d]: Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx
+: Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx
 
-[^src-5e2fc7]: Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx
+: Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx

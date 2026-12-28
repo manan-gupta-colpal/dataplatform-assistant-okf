@@ -3,13 +3,8 @@ type: Reference
 title: "Enterprise Common Column Naming Standards"
 description: "Enterprise column naming data dictionary."
 tags: [naming, dictionary, standards]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-718bf0
-    resource: "office://Data Dictionary - Enterprise Common Column Naming Standards.xlsx"
-    title: "Data Dictionary - Enterprise Common Column Naming Standards.xlsx"
 ---
-This concept covers **Enterprise Common Column Naming Standards**. Knowledge is grouped by topic (not by source document).[^src-718bf0]
+This concept covers **Enterprise Common Column Naming Standards**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -123,6 +118,6 @@ This concept covers **Enterprise Common Column Naming Standards**. Knowledge is 
 | Finance |  | discount_amount | Discount Amount | Calculated financial discount | NUMBER(18,2) | Cost reduction |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Finance |  | commitment_amount | Commitment Amount | Reserved financial allocation | NUMBER(18,2) | Budget tracking |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-[^src-122ffc]: Data Dictionary - Enterprise Common Column Naming Standards.xlsx
+: Data Dictionary - Enterprise Common Column Naming Standards.xlsx
 
-[^src-718bf0]: Data Dictionary - Enterprise Common Column Naming Standards.xlsx
+: Data Dictionary - Enterprise Common Column Naming Standards.xlsx

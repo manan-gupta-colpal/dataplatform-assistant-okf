@@ -3,25 +3,8 @@ type: Reference
 title: "Data Standards Adoption Lifecycle"
 description: "How data standards are introduced, adopted, and maintained over time."
 tags: [standards, lifecycle, architecture]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-60416c
-    resource: "office://Spicy Mint (1&2) Introduction Workshop.pptx"
-    title: "Spicy Mint (1&2) Introduction Workshop.pptx"
-  - id: src-7c07cc
-    resource: "office://Spicy Mint 3 Release Deck.pptx"
-    title: "Spicy Mint 3 Release Deck.pptx"
-  - id: src-c8e5c4
-    resource: "office://Spicy Mint 4 Release Deck.pptx"
-    title: "Spicy Mint 4 Release Deck.pptx"
-  - id: src-cc8943
-    resource: "office://Spicy Mint 5 Release Deck.pptx"
-    title: "Spicy Mint 5 Release Deck.pptx"
-  - id: src-709ea6
-    resource: "office://Spicy Mint Release Template.pptx"
-    title: "Spicy Mint Release Template.pptx"
 ---
-This concept groups **related** knowledge about Data Standards Adoption Lifecycle. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-60416c]
+This concept groups **related** knowledge about Data Standards Adoption Lifecycle. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Content
 
@@ -70,7 +53,7 @@ New Platform Architecture Standards
 
 New with Spicy Mint*
 
-Note : Both Video Sessions cover the same information
+Note: Both Video Sessions cover the same information
 
 Click me!
 
@@ -210,13 +193,13 @@ Q2’s Analytics Engineering Standards and Best Practices has been replaced by t
 
 Q2’s Raw Layer Standards has been replaced by a revised version: Raw layer Standard (Revised)
 
-Q2’s Snowflake Architecture Overview has been replaced with a revised version : Snowflake Architecture Overview (Revised)
+Q2’s Snowflake Architecture Overview has been replaced with a revised version: Snowflake Architecture Overview (Revised)
 
 Consumption Layer standards and best practices have been outlined in the Revise AE Handbook.
 
 dbt Setup Guide
 
-Guidelines of Platform Access and Roles have been spun out to its own document : Data Platform Access and Roles
+Guidelines of Platform Access and Roles have been spun out to its own document: Data Platform Access and Roles
 
 Two Guidance Memos have been published: one on the use of the no_cicd tag, and another on older versions of Snowflake Drivers reaching end of support.
 
@@ -238,7 +221,7 @@ Analytics Engineering  Handbook (Revised)
 
 Raw layer Standard (Revised)
 
-Memo : No_cicd
+Memo: No_cicd
 
 Data Platform Document Index
 
@@ -374,8 +357,8 @@ our Solution Architecture team will conduct regular audits of selected areas acr
 This proactive auditing helps us maintain high standards and catch any deviations early.
 This structured lifecycle ensures that our data platform evolves with robust, consistent standards, leading to a more reliable, secure, and valuable data ecosystem for everyone at Colgate-Palmolive. It's a continuous process of improvement and governance."
 
-[^src-60416c]: Spicy Mint (1&2) Introduction Workshop.pptx
-[^src-7c07cc]: Spicy Mint 3 Release Deck.pptx
-[^src-c8e5c4]: Spicy Mint 4 Release Deck.pptx
-[^src-cc8943]: Spicy Mint 5 Release Deck.pptx
-[^src-709ea6]: Spicy Mint Release Template.pptx
+: Spicy Mint (1&2) Introduction Workshop.pptx
+: Spicy Mint 3 Release Deck.pptx
+: Spicy Mint 4 Release Deck.pptx
+: Spicy Mint 5 Release Deck.pptx
+: Spicy Mint Release Template.pptx

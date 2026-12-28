@@ -3,13 +3,8 @@ type: Playbook
 title: "Prerequisites: Snowflake, BigQuery, Cloud Functions"
 description: "Prerequisites before lab/cloud-function work on Snowflake and BigQuery."
 tags: [lab, snowflake, bigquery, playbook]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-fbbc1f
-    resource: "office://Prerequisites-snowflake-bigquery-cloud-function.docx"
-    title: "Prerequisites-snowflake-bigquery-cloud-function.docx"
 ---
-This concept covers **Prerequisites: Snowflake, BigQuery, Cloud Functions**. Knowledge is grouped by topic (not by source document).[^src-fbbc1f]
+This concept covers **Prerequisites: Snowflake, BigQuery, Cloud Functions**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -197,6 +192,6 @@ Spot-check that tables are EXTERNAL with Iceberg source format, and that the set
 - https://github.com/colpal/cloudeng-tf/pull/5592
 - https://github.com/colpal/data-platforms-infrastructure/pull/1714
 
-[^src-118d16]: Prerequisites-snowflake-bigquery-cloud-function.docx
+: Prerequisites-snowflake-bigquery-cloud-function.docx
 
-[^src-fbbc1f]: Prerequisites-snowflake-bigquery-cloud-function.docx
+: Prerequisites-snowflake-bigquery-cloud-function.docx

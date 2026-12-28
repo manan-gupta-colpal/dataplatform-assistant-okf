@@ -3,13 +3,8 @@ type: Reference
 title: "CP Data Architecture Overview"
 description: "High-level CP data platform architecture."
 tags: [architecture, reference]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-51bd4f
-    resource: "office://CP Data Architecture Overview.pptx"
-    title: "CP Data Architecture Overview.pptx"
 ---
-This concept covers **CP Data Architecture Overview**. Knowledge is grouped by topic (not by source document).[^src-51bd4f]
+This concept covers **CP Data Architecture Overview**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -261,6 +256,6 @@ Inside "Snowflake {Dev/Prod} Account," three parallel columns Raw, Curated, Cons
 
 Decorative logo/icon; no substantive diagram text. Blue line-art browser window with tiles, pie chart, line graph, and bar chart suggesting a BI dashboard UI.
 
-[^src-195d37]: CP Data Architecture Overview.pptx
+: CP Data Architecture Overview.pptx
 
-[^src-51bd4f]: CP Data Architecture Overview.pptx
+: CP Data Architecture Overview.pptx

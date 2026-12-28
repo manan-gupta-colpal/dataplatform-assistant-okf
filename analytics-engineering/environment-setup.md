@@ -3,13 +3,8 @@ type: Playbook
 title: "Analytics Environment Setup"
 description: "One-time local/cloud setup for dbt analytics development."
 tags: [dbt, setup, playbook]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-3d26f6
-    resource: "office://Analytics Environment Setup Guide.docx"
-    title: "Analytics Environment Setup Guide.docx"
 ---
-This concept covers **Analytics Environment Setup**. Knowledge is grouped by topic (not by source document).[^src-3d26f6]
+This concept covers **Analytics Environment Setup**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -45,7 +40,7 @@ source dbt-env/bin/activate
 
 ##### Configure Your profiles.yml File
 
-Your local dbt setup needs a profiles.yml file to connect to Snowflake. This file should be kept separate from your project's repository  to avoid it being confused with the repo’s profiles.yml, which is configured to work with our CI/CD. The recommended location is in a .dbt/ directory within your home directory (~/.dbt/).
+Your local dbt setup needs a profiles.yml file to connect to Snowflake. This file should be kept separate from your project's repository  to avoid it being confused with the repo’s profiles.yml, which is configured to work with our CI/CD. The recommended location is in a.dbt/ directory within your home directory (~/.dbt/).
 
 You need to set the DBT_PROFILES_DIR environment variable to the directory to the location of your local profiles.yml
 
@@ -123,7 +118,7 @@ Follow Up: Access requests expire after 7 days. If you need to follow up on your
 
 To get the most benefit from our standardized linter, you must clone the official style guide repository and configure your local code editor to use it directly. Follow these steps for a one-time setup.
 
-Step 1: Clone the Official Style Guide Repository First, clone the sql-style-guide repository to your local machine. This repository contains the central .sqlfluff configuration file that defines all our rules.
+Step 1: Clone the Official Style Guide Repository First, clone the sql-style-guide repository to your local machine. This repository contains the central.sqlfluff configuration file that defines all our rules.
 
 Bash
 
@@ -198,7 +193,7 @@ Crucially, you must replace <path_to_your_cloned_repo> with the absolute path to
 
 With the setup complete, you can now use SQLFluff in several ways:
 
-Automatic Formatting in VSCode: Simply open a .sql file and use the "Format Document" command (often Shift+Alt+F or Shift+Option+F). The linter will automatically fix any formatting violations.
+Automatic Formatting in VSCode: Simply open a.sql file and use the "Format Document" command (often Shift+Alt+F or Shift+Option+F). The linter will automatically fix any formatting violations.
 
 Viewing Errors: Hover over any underlined code in VSCode to see a description of the linting error.
 
@@ -212,6 +207,6 @@ To automatically fix violations: sqlfluff fix path/to/your/file.sql
 
 - https://docs.getdbt.com/docs/cloud/studio-ide/lint-format#customize-linting
 
-[^src-446fb0]: Analytics Environment Setup Guide.docx
+: Analytics Environment Setup Guide.docx
 
-[^src-3d26f6]: Analytics Environment Setup Guide.docx
+: Analytics Environment Setup Guide.docx

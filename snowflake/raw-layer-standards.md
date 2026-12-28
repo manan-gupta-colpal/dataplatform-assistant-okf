@@ -3,13 +3,8 @@ type: Policy
 title: "RAW Layer Standards"
 description: "Standards for the Snowflake RAW layer."
 tags: [snowflake, raw, policy]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-43c790
-    resource: "office://RAW Layer Standards.docx"
-    title: "RAW Layer Standards.docx"
 ---
-This concept covers **RAW Layer Standards**. Knowledge is grouped by topic (not by source document).[^src-43c790]
+This concept covers **RAW Layer Standards**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -241,6 +236,6 @@ Contact Email: dp_data_warehousing@colpal.com
 
 Ownership: As part of the request, the team must be designated as the official data domain owner for each specific SAP table, as a single table can only be owned by one domain.
 
-[^src-7fce2d]: RAW Layer Standards.docx
+: RAW Layer Standards.docx
 
-[^src-43c790]: RAW Layer Standards.docx
+: RAW Layer Standards.docx

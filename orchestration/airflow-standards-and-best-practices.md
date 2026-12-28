@@ -3,13 +3,8 @@ type: Policy
 title: "Airflow Standards and Best Practices"
 description: "Airflow DAG, container, and ops standards for CP data platforms."
 tags: [airflow, orchestration, policy]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-807375
-    resource: "office://Airflow Standards & Best Practices.docx"
-    title: "Airflow Standards & Best Practices.docx"
 ---
-This concept covers **Airflow Standards and Best Practices**. Knowledge is grouped by topic (not by source document).[^src-807375]
+This concept covers **Airflow Standards and Best Practices**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -173,7 +168,7 @@ image_mapper:
 
 
 
-This custom plugin will primarily be used for testing proposed container changes in the airflow-containers repository before they are merged into the master branch and released as the latest :prd tag image. The Data Engineering Platforms team will proactively reach out to impacted instances for consent and alignment before the custom plugin is leveraged for testing. Additionally, individual teams may request to use the plugin by submitting a PR to enable remapping in their own values.yaml.
+This custom plugin will primarily be used for testing proposed container changes in the airflow-containers repository before they are merged into the master branch and released as the latest:prd tag image. The Data Engineering Platforms team will proactively reach out to impacted instances for consent and alignment before the custom plugin is leveraged for testing. Additionally, individual teams may request to use the plugin by submitting a PR to enable remapping in their own values.yaml.
 
 # Airflow DAG Guidelines & Best Practices
 
@@ -457,7 +452,7 @@ annotations = {
 
 """{{ with secret "secret/<path_to_secret>" }}
 
-{{ .Data | toJSON }}
+{{.Data | toJSON }}
 
 {{ end }}"""
 
@@ -469,7 +464,7 @@ annotations = {
 
 f"""{{{{ with secret "secret/gcp-service-accounts/{project_id}/gcp-sa-storage" }}}}
 
-{{{{ .Data.data.key | base64Decode }}}}
+{{{{.Data.data.key | base64Decode }}}}
 
 {{{{ end }}}}"""
 
@@ -652,7 +647,7 @@ Airflow Datasets implement the basic computer science “producer-consumer probl
 
 from airflow.datasets import Dataset
 
-with DAG(dag_id="producer", ...):
+with DAG(dag_id="producer",...):
 
 MyOperator(
 
@@ -876,7 +871,7 @@ n/a
 
 | Description | Users of the Data Engineering platform as well as domain repository owners have responsibility over the individual DAG(s) they have authored and/or approved into their environment(s). This includes first-level troubleshooting such as investigating and resolving basic operational issues or errors in the pipeline. | The solution architecture team can offer advanced technical support to Tier 1 teams for more complex issues that require data platform expertise. Tier 2 will help analyze support requests to determine if they are truly platform related, and escalate to Tier 3 if appropriate. | Tier 3 support is for addressing systemic issues on the platform affecting multiple teams/domains. Once support requests reach this level, the goal will be to provide long-term remediation(s) and/or enhancement(s). |
 
-| Contact | Domain repository owner can be found in each repository’s CODEOWNER file under .github/ | Support Form Email | Email |
+| Contact | Domain repository owner can be found in each repository’s CODEOWNER file under.github/ | Support Form Email | Email |
 
 | Operator | Function | Level of Recommendation |
 
@@ -1004,6 +999,6 @@ Same GCP metric picker UI with search "memory utilization." Left column lists Po
 
 Decorative logo/icon; no substantive diagram text. Black GitHub Octocat silhouette inside a dark gray circle on black background.
 
-[^src-0b622e]: Airflow Standards & Best Practices.docx
+: Airflow Standards & Best Practices.docx
 
-[^src-807375]: Airflow Standards & Best Practices.docx
+: Airflow Standards & Best Practices.docx

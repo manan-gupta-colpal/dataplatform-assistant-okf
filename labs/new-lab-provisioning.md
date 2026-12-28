@@ -3,13 +3,8 @@ type: Playbook
 title: "New Lab Provisioning"
 description: "Provision a new data lab environment."
 tags: [lab, provisioning, playbook]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-6a7de6
-    resource: "office://New Lab Provisioning.docx"
-    title: "New Lab Provisioning.docx"
 ---
-This concept covers **New Lab Provisioning**. Knowledge is grouped by topic (not by source document).[^src-6a7de6]
+This concept covers **New Lab Provisioning**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -83,7 +78,7 @@ user_names = [
 
 "JOHN_SMITH@HILLSPET.COM",
 
-# ...
+#...
 
 ]
 
@@ -111,6 +106,6 @@ user_names = [
 
 | 8 | grant-account-role/ | <domain>-lab-<id>-contributor--<id>-users.tf | Grants the contributor role to the lab user list |
 
-[^src-b8efbd]: New Lab Provisioning.docx
+: New Lab Provisioning.docx
 
-[^src-6a7de6]: New Lab Provisioning.docx
+: New Lab Provisioning.docx

@@ -3,13 +3,8 @@ type: Reference
 title: "Sigma Roles and Domain Hierarchy"
 description: "Sigma role plan aligned to CP data domain hierarchy."
 tags: [sigma, roles, visualization]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-19a62f
-    resource: "office://SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx"
-    title: "SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx"
 ---
-This concept covers **Sigma Roles and Domain Hierarchy**. Knowledge is grouped by topic (not by source document).[^src-19a62f]
+This concept covers **Sigma Roles and Domain Hierarchy**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -19,7 +14,7 @@ This concept covers **Sigma Roles and Domain Hierarchy**. Knowledge is grouped b
 | CDO | Peter Wirengard | Scott Harcourt | CDO_VIEWER  EXT_SALES_VIEWER | CDO Angelica Jimenez BP_Vikash Yadav BP_Yogesh Rai Carla Honc Komal Agrawal Sagar Raythatha Sanjana Talekar Sujitha Gowda | Commercial Planning | Peter Wirengard | angelica | Atlas (Planned Promo/Events, Baseline Volume/Spend) |
 |  |  |  |  |  | Omni-Channel Customer Execution (OCCE) | Andrea Edwards | Marah | Sales Cloud (), Service Cloud, Vispera (), MediaFly (), LatAm G-Pro, |
 |  |  |  |  |  | Indirect Trade | Anusha Tandlam | Sanjana | SAP DMS (), Indirect Distributor Data (e.g. ITT, Henry Schien, Hill's EU etc.) |
-|  |  |  |  |  | Retailer Point of Sale (POS) | Peter Wirengard | Sagar | Local Data Sources (Walmart_NA, Target_NA, Target_Canada, ...) |
+|  |  |  |  |  | Retailer Point of Sale (POS) | Peter Wirengard | Sagar | Local Data Sources (Walmart_NA, Target_NA, Target_Canada,...) |
 | Supply Chain | Vannesa Pazmino-Cevallos | Sai Panamgipalli | SC_VIEWER | Supply Chain Evangeline Mavarkar Mrutunjay Biswal Joe Gordon | Environment, Health and Safety (EHS) | Christine Shourt |  | Gensuite |
 |  |  |  |  |  | Manufacturing & Engineering | Maciej Palasz | Joe Gordon | Opera, InBatch, Historian, Augry, Augmentir, Alarm |
 |  |  |  |  |  | Planning | Margarito Riveros | Margarito Riveros | SAP Planning, APO, Kinaxis, VMI |
@@ -80,12 +75,12 @@ This concept covers **Sigma Roles and Domain Hierarchy**. Knowledge is grouped b
 |  |  |  |  |  | Consumer Panel | TBD |  | Kantar |
 |  |  |  |  |  | Consumer Affairs | Christian Niederauer |  | Call center data |
 |  |  |  |  |  | Global Insights | TBD |  |  |
-| EMEA Analystics | Anne-Marie Fitzpatrick | Kevin Devaney | No dedicated connection, can use any domain connections and role | GIT EMEA Analytics, CBS_Analytics_NA Team Saurabh Yeramwar, Tejas Shah , Satish Subramanian |  |  |  |  |
-| NA Analystics | Divya Jain | Ryan Kim | No dedicated connection, can use any domain connections and role | CBS_Analytics_NA Team  Tejas Shah , Satish Subramanian |  |  |  |  |
-| APAC Analystics |  |  | No dedicated connection, can use any domain connections and role | CBS_Analytics  Tejas Shah , Satish Subramanian |  |  |  |  |
+| EMEA Analystics | Anne-Marie Fitzpatrick | Kevin Devaney | No dedicated connection, can use any domain connections and role | GIT EMEA Analytics, CBS_Analytics_NA Team Saurabh Yeramwar, Tejas Shah, Satish Subramanian |  |  |  |  |
+| NA Analystics | Divya Jain | Ryan Kim | No dedicated connection, can use any domain connections and role | CBS_Analytics_NA Team  Tejas Shah, Satish Subramanian |  |  |  |  |
+| APAC Analystics |  |  | No dedicated connection, can use any domain connections and role | CBS_Analytics  Tejas Shah, Satish Subramanian |  |  |  |  |
 | Hills  |  |  |  |  |  |  |  |  |
 | … | (truncated after 200 rows on sheet Domain Hierarchy) |  |  |  |  |  |  |  |
 
-[^src-fca25d]: SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx
+: SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx
 
-[^src-19a62f]: SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx
+: SIGMA Role plan inline with CP Data Domain Hierarchy_.xlsx

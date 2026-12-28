@@ -3,13 +3,8 @@ type: Playbook
 title: "Sigma Report Hosting via Freshservice"
 description: "Enterprise Sigma report hosting and access must go through Freshservice catalog (no direct link sharing)."
 tags: [sigma, freshservice, visualization]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-a66ff5
-    resource: "office://Spicy Mint 6 Release Deck.pptx"
-    title: "Spicy Mint 6 Release Deck.pptx"
 ---
-This concept groups **related** knowledge about Sigma Report Hosting via Freshservice. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-a66ff5]
+This concept groups **related** knowledge about Sigma Report Hosting via Freshservice. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Content
 
@@ -43,4 +38,4 @@ Doc: Sigma Report Hosting Via Fresh Service
 
 Question or clarifications: Email sigma_admins@colpal.com
 
-[^src-a66ff5]: Spicy Mint 6 Release Deck.pptx
+: Spicy Mint 6 Release Deck.pptx

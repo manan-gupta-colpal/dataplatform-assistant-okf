@@ -3,14 +3,9 @@ type: Reference
 title: "CP Data Domain Hierarchy (archived)"
 description: "Archived domain hierarchy spreadsheet."
 tags: [architecture, domain, archived]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
 status: deprecated
-sources:
-  - id: src-f11d94
-    resource: "office://(Archived) CP Data Domain Hierarchy.xlsx"
-    title: "(Archived) CP Data Domain Hierarchy.xlsx"
 ---
-This concept covers **CP Data Domain Hierarchy (archived)**. Knowledge is grouped by topic (not by source document).[^src-f11d94]
+This concept covers **CP Data Domain Hierarchy (archived)**. Knowledge is grouped by topic (not by source document).
 
 This source is marked archived or superseded in its filename; treat it as historical.
 
@@ -23,7 +18,7 @@ This source is marked archived or superseded in its filename; treat it as histor
 | CDO | Peter Wirengard | Commercial Planning | Peter Wirengard | Atlas (Planned Promo/Events, Baseline Volume/Spend) |
 |  |  | Omni-Channel Customer Execution (OCCE) | Andrea Edwards | Sales Cloud (), Service Cloud, Vispera (), MediaFly (), LatAm G-Pro, |
 |  |  | Indirect Trade | Anusha Tandlam | SAP DMS (), Indirect Distributor Data (e.g. ITT, Henry Schien, Hill's EU etc.) |
-|  |  | Retailer Point of Sale (POS) | Peter Wirengard | Local Data Sources (Walmart_NA, Target_NA, Target_Canada, ...) |
+|  |  | Retailer Point of Sale (POS) | Peter Wirengard | Local Data Sources (Walmart_NA, Target_NA, Target_Canada,...) |
 | Supply Chain | Vannesa Pazmino-Cevallos | Environment, Health and Safety (EHS) | Christine Shourt | Gensuite |
 |  |  | Manufacturing & Engineering | Maciej Palasz | Opera, InBatch, Historian, Augry, Augmentir, Alarm |
 |  |  | Planning | Margarito Riveros | SAP Planning, APO, Kinaxis, VMI |
@@ -89,6 +84,6 @@ This source is marked archived or superseded in its filename; treat it as histor
 
 - https://docs.google.com/spreadsheets/d/1svWTqmRKT1MC2F67ztYXnMdDyn1tJ7ll7rmS8Wc7VyA
 
-[^src-aeb570]: (Archived) CP Data Domain Hierarchy.xlsx
+: (Archived) CP Data Domain Hierarchy.xlsx
 
-[^src-f11d94]: (Archived) CP Data Domain Hierarchy.xlsx
+: (Archived) CP Data Domain Hierarchy.xlsx

@@ -3,13 +3,8 @@ type: Playbook
 title: "Data Platform Access and Roles"
 description: "How platform access and Snowflake roles are provisioned (Okta SCIM)."
 tags: [okta, scim, access, playbook]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-d1f584
-    resource: "office://Data Platform Access and Roles.docx"
-    title: "Data Platform Access and Roles.docx"
 ---
-This concept covers **Data Platform Access and Roles**. Knowledge is grouped by topic (not by source document).[^src-d1f584]
+This concept covers **Data Platform Access and Roles**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -101,6 +96,6 @@ The process of classifying a dataset as Restricted or Highly-Restricted requires
 
 Accessing data that has been classified as Restricted or Highly-Restricted requires additional roles beyond the standard user personas described in this document.
 
-[^src-1cd950]: Data Platform Access and Roles.docx
+: Data Platform Access and Roles.docx
 
-[^src-d1f584]: Data Platform Access and Roles.docx
+: Data Platform Access and Roles.docx

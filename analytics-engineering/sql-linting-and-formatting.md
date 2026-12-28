@@ -3,13 +3,8 @@ type: Policy
 title: "SQL Linting and Formatting"
 description: "SQL linting and formatting standards."
 tags: [sql, linting, policy]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-4a88dc
-    resource: "office://SQL Linting and Formatting Guide.docx"
-    title: "SQL Linting and Formatting Guide.docx"
 ---
-This concept covers **SQL Linting and Formatting**. Knowledge is grouped by topic (not by source document).[^src-4a88dc]
+This concept covers **SQL Linting and Formatting**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -19,7 +14,7 @@ This concept covers **SQL Linting and Formatting**. Knowledge is grouped by topi
 
 This document outlines the official SQL style guide for the Data Platforms team and explains how to use our standard linting tool to enforce these conventions. The purpose of this guide is to ensure that all SQL code across the organization is consistent, readable, and maintainable.
 
-Git Repo : https://github.com/colpal/sql-style-guide
+Git Repo: https://github.com/colpal/sql-style-guide
 
 Our standards are heavily based on the mattm/sql-style-guide, with some minor tweaks to be better suited to our organization.
 
@@ -31,7 +26,7 @@ To automatically check and enforce these standards, we use SQLFluff, a dialect-f
 
 To get the most benefit from our standardized linter, you must clone the official style guide repository and configure your local code editor to use it directly. Follow these steps for a one-time setup.
 
-Step 1: Clone the Official Style Guide Repository First, clone the sql-style-guide repository to your local machine. This repository contains the central .sqlfluff configuration file that defines all our rules.
+Step 1: Clone the Official Style Guide Repository First, clone the sql-style-guide repository to your local machine. This repository contains the central.sqlfluff configuration file that defines all our rules.
 
 Bash
 
@@ -108,7 +103,7 @@ Crucially, you must replace <path_to_your_cloned_repo> with the absolute path to
 
 With the setup complete, you can now use SQLFluff in several ways:
 
-Automatic Formatting in VSCode: Simply open a .sql file and use the "Format Document" command (often Shift+Alt+F or Shift+Option+F). The linter will automatically fix any formatting violations.
+Automatic Formatting in VSCode: Simply open a.sql file and use the "Format Document" command (often Shift+Alt+F or Shift+Option+F). The linter will automatically fix any formatting violations.
 
 Viewing Errors: Hover over any underlined code in VSCode to see a description of the linting error.
 
@@ -534,7 +529,7 @@ SQL
 
 -- Good
 
-select ...
+select...
 
 from users
 
@@ -542,7 +537,7 @@ left join charges on users.id = charges.user_id
 
 -- primary_key = foreign_key --> one-to-many --> fanout
 
-select ...
+select...
 
 from charges
 
@@ -552,7 +547,7 @@ left join users on charges.user_id = users.id
 
 -- Bad
 
-select ...
+select...
 
 from users
 
@@ -832,6 +827,6 @@ with d1 as (
 
 
 
-[^src-26685c]: SQL Linting and Formatting Guide.docx
+: SQL Linting and Formatting Guide.docx
 
-[^src-4a88dc]: SQL Linting and Formatting Guide.docx
+: SQL Linting and Formatting Guide.docx

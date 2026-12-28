@@ -3,13 +3,8 @@ type: Reference
 title: "Data Platforms Standards Index"
 description: "Index of data platform standards documents."
 tags: [standards, index]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-debbf6
-    resource: "office://Data Platforms Standards Index.docx"
-    title: "Data Platforms Standards Index.docx"
 ---
-This concept covers **Data Platforms Standards Index**. Knowledge is grouped by topic (not by source document).[^src-debbf6]
+This concept covers **Data Platforms Standards Index**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -92,6 +87,6 @@ Standards and conventions for Snowflake’s Curated layer.
 - https://docs.google.com/document/u/0/d/1XceAFA3Bt6v-ETCDKS4wWAsWzAxWrJmI3jcLLiSjaWo/edit
 - https://docs.google.com/document/d/1gKzPmusXLArKT8WJkKKIErXwCw0XwIVFKgT1yO4LcAg/edit?tab=t.0
 
-[^src-c7b429]: Data Platforms Standards Index.docx
+: Data Platforms Standards Index.docx
 
-[^src-debbf6]: Data Platforms Standards Index.docx
+: Data Platforms Standards Index.docx

@@ -3,13 +3,8 @@ type: Reference
 title: "Certified Metadata and Codeowners"
 description: "Certified metadata tags and domain codeowners notifications for dbt/consumption assets."
 tags: [dbt, atlan, governance]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-cc8943
-    resource: "office://Spicy Mint 5 Release Deck.pptx"
-    title: "Spicy Mint 5 Release Deck.pptx"
 ---
-This concept groups **related** knowledge about Certified Metadata and Codeowners. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-cc8943]
+This concept groups **related** knowledge about Certified Metadata and Codeowners. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Content
 
@@ -39,7 +34,7 @@ If you’re a Domain Owner or governance stakeholder: You now have a clear, enfo
 
 Read the Certified Model Tagging Usage Guide to get the full details on administering the tag and model certification.
 
-Build : Certified Models Tagging
+Build: Certified Models Tagging
 
 Data Platforms
 
@@ -82,6 +77,6 @@ Each domain is provisioned a codeowners github team (e.g. analytics-{dmn}-codeow
 
 You can refer to the Usage Guide for more information.
 
-Build : Lineage Impact Integration
+Build: Lineage Impact Integration
 
-[^src-cc8943]: Spicy Mint 5 Release Deck.pptx
+: Spicy Mint 5 Release Deck.pptx

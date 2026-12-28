@@ -3,13 +3,8 @@ type: Reference
 title: "Snowflake Asset Tagging and Chargeback"
 description: "Tagging data assets by domain/division/layer for cost attribution."
 tags: [snowflake, tagging, cost]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-a66ff5
-    resource: "office://Spicy Mint 6 Release Deck.pptx"
-    title: "Spicy Mint 6 Release Deck.pptx"
 ---
-This concept groups **related** knowledge about Snowflake Asset Tagging and Chargeback. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-a66ff5]
+This concept groups **related** knowledge about Snowflake Asset Tagging and Chargeback. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Content
 
@@ -35,8 +30,8 @@ You can start leveraging these tags to accelerate data discovery by filtering fo
 
 Keep on the lookout for tagging enhancements in future releases. We intend to make data product and data source (i.e. tags for consumption and raw data, respectively) available in the platform in a similar fashion.
 
-Build : Metadata Tags in snowflake
+Build: Metadata Tags in snowflake
 
 Key Contributors: Atul Sharma (KPMG), Tanvi Bhagwat, Sagar Raythatha
 
-[^src-a66ff5]: Spicy Mint 6 Release Deck.pptx
+: Spicy Mint 6 Release Deck.pptx

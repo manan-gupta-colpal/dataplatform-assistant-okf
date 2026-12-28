@@ -3,13 +3,8 @@ type: Reference
 title: "New Data Architecture Overview"
 description: "Updated data architecture overview."
 tags: [architecture, reference]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-923f14
-    resource: "office://New Data Architecture Overview.docx"
-    title: "New Data Architecture Overview.docx"
 ---
-This concept covers **New Data Architecture Overview**. Knowledge is grouped by topic (not by source document).[^src-923f14]
+This concept covers **New Data Architecture Overview**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -101,13 +96,13 @@ To distinguish between environments for different business units, each database 
 
 The standard format is:
 
-RAW Database :<DOMAIN_ABBREVIATION>_RAW
+RAW Database:<DOMAIN_ABBREVIATION>_RAW
 
-Curated Database :<DOMAIN_ABBREVIATION>_CUR for Domain DBs
+Curated Database:<DOMAIN_ABBREVIATION>_CUR for Domain DBs
 
-Consumption Database :<DOMAIN_ABBREVIATION>_CON for Domain DBs OR <DIVISION_ABBREVIATION>_CUR for Divisional DBs
+Consumption Database:<DOMAIN_ABBREVIATION>_CON for Domain DBs OR <DIVISION_ABBREVIATION>_CUR for Divisional DBs
 
-SBX Databases : <DOMAIN_ABBREVIATION>_CUR_SBX, <DOMAIN_ABBREVIATION >_CON_SBX
+SBX Databases: <DOMAIN_ABBREVIATION>_CUR_SBX, <DOMAIN_ABBREVIATION >_CON_SBX
 
 Examples:
 
@@ -174,6 +169,6 @@ Official subdomains and subdomain abbreviations are in the CP Data Domain - Subd
 - https://docs.google.com/document/d/1gKzPmusXLArKT8WJkKKIErXwCw0XwIVFKgT1yO4LcAg/edit?tab=t.0
 - https://docs.google.com/document/d/1vpO5efqI4WbUrz4W3c5VVggfOZidbLF2a12XsaTMMTg/edit?tab=t.0#heading=h.6nv7sdtxu6ov
 
-[^src-cf0a73]: New Data Architecture Overview.docx
+: New Data Architecture Overview.docx
 
-[^src-923f14]: New Data Architecture Overview.docx
+: New Data Architecture Overview.docx

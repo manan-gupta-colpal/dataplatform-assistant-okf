@@ -3,13 +3,8 @@ type: Reference
 title: "Sigma Workspace and Team Governance"
 description: "Sigma workspace/team layout aligned to domain hierarchy and permissions."
 tags: [sigma, workspace, governance]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-a66ff5
-    resource: "office://Spicy Mint 6 Release Deck.pptx"
-    title: "Spicy Mint 6 Release Deck.pptx"
 ---
-This concept groups **related** knowledge about Sigma Workspace and Team Governance. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-a66ff5]
+This concept groups **related** knowledge about Sigma Workspace and Team Governance. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Content
 
@@ -69,4 +64,4 @@ Doc: Sigma Best Practices for Sharing Content
 
 Question or clarifications: Email sigma_admins@colpal.com
 
-[^src-a66ff5]: Spicy Mint 6 Release Deck.pptx
+: Spicy Mint 6 Release Deck.pptx

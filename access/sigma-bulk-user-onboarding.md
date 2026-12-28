@@ -3,13 +3,8 @@ type: Playbook
 title: "Sigma Bulk User Onboarding"
 description: "SOP for governed Sigma onboarding of large user cohorts via Freshservice and Okta SSO."
 tags: [sigma, freshservice, okta, onboarding]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-a66ff5
-    resource: "office://Spicy Mint 6 Release Deck.pptx"
-    title: "Spicy Mint 6 Release Deck.pptx"
 ---
-This concept groups **related** knowledge about Sigma Bulk User Onboarding. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-a66ff5]
+This concept groups **related** knowledge about Sigma Bulk User Onboarding. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Related concepts
 
@@ -49,4 +44,4 @@ Doc: Sigma Standard for Bulk Onboarding
 
 Question or clarifications: Email sigma_admins@colpal.com
 
-[^src-a66ff5]: Spicy Mint 6 Release Deck.pptx
+: Spicy Mint 6 Release Deck.pptx

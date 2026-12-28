@@ -3,13 +3,8 @@ type: Playbook
 title: "Centralized Dockerfile Deployments"
 description: "Playbook for upgrading to centralized Dockerfile-based deployments."
 tags: [docker, deployment, playbook]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-c0f446
-    resource: "office://Upgrading to Centralized Dockerfile Deployments.docx"
-    title: "Upgrading to Centralized Dockerfile Deployments.docx"
 ---
-This concept covers **Centralized Dockerfile Deployments**. Knowledge is grouped by topic (not by source document).[^src-c0f446]
+This concept covers **Centralized Dockerfile Deployments**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -17,7 +12,7 @@ Colgate-Palmolive GIT - Data Platforms Warehousing
 
 DBT Version Upgrade Process
 
-Last Updated : May 20, 2026
+Last Updated: May 20, 2026
 
 ## 1. Process Overview
 
@@ -55,9 +50,9 @@ Note that DP 1.0 and DP 2.0 implementations reference their own images, dbt-dock
 
 This eliminates the need to install DBT packages from scratch.
 
-For an In-platform example of a modified Dockerfile see : https://github.com/colpal/analytics-git/blob/feature/upgrade-dockerfile/dbt/Dockerfile
+For an In-platform example of a modified Dockerfile see: https://github.com/colpal/analytics-git/blob/feature/upgrade-dockerfile/dbt/Dockerfile
 
-Reference code :
+Reference code:
 
 # dbt/Dockerfile
 
@@ -71,11 +66,11 @@ RUN echo "${DBT_VERSION_TYPE}"
 
 # Profiles Directory
 
-RUN mkdir .dbt
+RUN mkdir.dbt
 
-WORKDIR .dbt
+WORKDIR.dbt
 
-COPY profiles.yml .
+COPY profiles.yml.
 
 # Set environment variables
 
@@ -145,7 +140,7 @@ DBT_DIR=/dbt
 
 WORKDIR $DBT_DIR
 
-COPY . .
+COPY..
 
 RUN dbt deps
 
@@ -261,11 +256,11 @@ ENV COMMON_DBT_IMG_ENV=${COMMON_DBT_IMG_ENV}
 
 RUN echo "${COMMON_DBT_IMG_ENV}"
 
-RUN mkdir .dbt
+RUN mkdir.dbt
 
-WORKDIR .dbt
+WORKDIR.dbt
 
-COPY profiles.yml .
+COPY profiles.yml.
 
 # Set environment variables
 
@@ -287,7 +282,7 @@ ENV DBT_DIR /dbt
 
 WORKDIR $DBT_DIR
 
-COPY . .
+COPY..
 
 RUN dbt deps
 
@@ -307,7 +302,7 @@ Add v2 Usage Guide
 
 Introduces legacy2 tag.
 
-Update tagging framework with dbt versions as of date : stable 1.10 → 1.11, beta 1.11 → 1.12.
+Update tagging framework with dbt versions as of date: stable 1.10 → 1.11, beta 1.11 → 1.12.
 
 Add framework rollout note: legacy2 is temporary to support migration of v1 repos, will not be maintained going forward.
 
@@ -315,7 +310,7 @@ Adds Dockerfile change guidance to “Steps to be followed by the Application Te
 
 Add in-line reference code, add link to Prod GIT example
 
-| Channel | Purpose | Example pin for versions as of : May 20, 2026 |
+| Channel | Purpose | Example pin for versions as of: May 20, 2026 |
 
 | --- | --- | --- |
 
@@ -349,6 +344,6 @@ GCP Artifact Registry Digests for dbt-docker-img (v1 line), Versions tab. Digest
 
 GCP Artifact Registry Digests for dbt-docker-img-v2, Versions tab, Hide OCI alternative artifacts enabled. Table rows show digest hashes, tags including 1.9.0 and dev on one digest, prod on another, plus untagged and hash-only tags; virtual size about 292.4 MB; created/updated Aug 2025. Used to compare semver and environment tags on the v2 dbt image line.
 
-[^src-85c37d]: Upgrading to Centralized Dockerfile Deployments.docx
+: Upgrading to Centralized Dockerfile Deployments.docx
 
-[^src-c0f446]: Upgrading to Centralized Dockerfile Deployments.docx
+: Upgrading to Centralized Dockerfile Deployments.docx

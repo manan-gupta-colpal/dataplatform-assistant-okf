@@ -3,13 +3,8 @@ type: Reference
 title: "Analyst Usage"
 description: "Analyst usage reference spreadsheet."
 tags: [analyst, visualization]
-generated: { by: "cursor/composer", at: "2026-12-28T11:38:37Z" }
-sources:
-  - id: src-7276f5
-    resource: "office://Analyst Usage.xlsx"
-    title: "Analyst Usage.xlsx"
 ---
-This concept covers **Analyst Usage**. Knowledge is grouped by topic (not by source document).[^src-7276f5]
+This concept covers **Analyst Usage**. Knowledge is grouped by topic (not by source document).
 
 # Content
 
@@ -217,6 +212,6 @@ This concept covers **Analyst Usage**. Knowledge is grouped by topic (not by sou
 | bianca_marengo@colpal.com | 8.0 |
 | … | (truncated after 200 rows on sheet Sheet1) |
 
-[^src-95c47a]: Analyst Usage.xlsx
+: Analyst Usage.xlsx
 
-[^src-7276f5]: Analyst Usage.xlsx
+: Analyst Usage.xlsx

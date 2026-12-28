@@ -3,13 +3,8 @@ type: Playbook
 title: "Domo Role Upgrade via Freshservice"
 description: "Upgrade Domo Social Role to Editor via Freshservice automation."
 tags: [domo, freshservice, roles]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-cc8943
-    resource: "office://Spicy Mint 5 Release Deck.pptx"
-    title: "Spicy Mint 5 Release Deck.pptx"
 ---
-This concept groups **related** knowledge about Domo Role Upgrade via Freshservice. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-cc8943]
+This concept groups **related** knowledge about Domo Role Upgrade via Freshservice. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Content
 
@@ -53,4 +48,4 @@ DOMO Role Upgrade/Downgrade
 
 Question or clarifications: Email domoadmins@colpal.com
 
-[^src-cc8943]: Spicy Mint 5 Release Deck.pptx
+: Spicy Mint 5 Release Deck.pptx

@@ -3,19 +3,14 @@ type: Playbook
 title: "dbt Version Upgrade Framework"
 description: "Twice-yearly dbt Core upgrade cycle: beta, rollout, deprecation."
 tags: [dbt, upgrade, analytics-engineering]
-generated: { by: "cursor/composer", at: "2026-12-28T11:41:51Z" }
-sources:
-  - id: src-a66ff5
-    resource: "office://Spicy Mint 6 Release Deck.pptx"
-    title: "Spicy Mint 6 Release Deck.pptx"
 ---
-This concept groups **related** knowledge about dbt Version Upgrade Framework. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).[^src-a66ff5]
+This concept groups **related** knowledge about dbt Version Upgrade Framework. Slides were split from Spicy Mint decks by topic (not kept as a whole deck).
 
 # Content
 
 ### From spicy-mint-6-release-deck-77101f
 
-Build : dbt Version Upgrade Framework
+Build: dbt Version Upgrade Framework
 
 What’s New
 
@@ -39,4 +34,4 @@ Follow our implementation guide for enrolling your repo into the centralized dbt
 
 Key Contributors:  Othniel Alexander, Tanvi Bhagwat, Dinesh Rupchandani
 
-[^src-a66ff5]: Spicy Mint 6 Release Deck.pptx
+: Spicy Mint 6 Release Deck.pptx
