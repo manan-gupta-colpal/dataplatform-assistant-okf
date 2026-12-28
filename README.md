@@ -1,14 +1,22 @@
-# dataplatform-assistant-okf
+﻿# dataplatform-assistant-okf
 
 OKF v0.3 knowledge bundle for Colgate data-platform standards, playbooks, and references.
 
-Concept Markdown (with YAML frontmatter) lives under `policies/`, `playbooks/`, and `references/`. Image meaning is baked into those files under `# Image descriptions`.
+Concepts are organized **by topic** (not by source Office file). Start at [`index.md`](index.md).
 
-This bundle intentionally has **no `log.md`** and **no committed Python**.
+## Topic folders
 
-## For agents
+| Folder | Scope |
+|--------|--------|
+| `access/` | Okta, SCIM, Freshservice access, roles |
+| `orchestration/` | Airflow, Dockerfile deployments |
+| `snowflake/` | Auth, RAW standards, EDW selection, tagging |
+| `analytics-engineering/` | dbt handbook, SQL lint, setup, upgrades |
+| `visualization/` | Sigma / Domo hosting, roles, support |
+| `architecture/` | Platform architecture overviews |
+| `ingestion/` | HVR / Freshservice request flows |
+| `standards/` | Naming, standards index, evaluators |
+| `labs/` | Lab provisioning and prerequisites |
+| `deprecated/` | Archived or superseded concepts |
 
-Start at [`index.md`](index.md).
-
-To refresh from Office inputs, follow
-[`.cursor/skills/okf-office-to-bundle/SKILL.md`](.cursor/skills/okf-office-to-bundle/SKILL.md).
+Image meaning (where extracted) is baked into concept Markdown. There is no `assets/` folder and no conversion skills in this repo.
