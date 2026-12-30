@@ -2,10 +2,10 @@
 name: okf-path-integrity
 description: >-
   Maintains dataplatform-assistant-okf structure and paths: topic-grouped
-  folders, index-driven navigation, no invented filenames, and the rules used
-  when reshaping the bundle (related concepts kept together). Use when editing
-  OKF docs/indexes, adding concepts, Retool agent tools/instructions for this
-  repo, or fixing File not found / wrong .md paths.
+  folders, a single references/ folder for all Office extracts, index-driven
+  navigation, citations on answers, and no invented filenames. Use when editing
+  OKF docs/indexes, adding concepts, Retool agent tools/instructions, or fixing
+  wrong .md paths.
 ---
 
 # OKF path integrity and structure
@@ -16,21 +16,23 @@ OKF version: **0.3**.
 ## Hard rules
 
 1. **Never invent paths.** Do not guess filenames like `access/okta-scim-and-changes.md`. Copy paths only from an `index.md` link target or from `git ls-files` / the filesystem.
-2. **Indexes are source of truth for navigation.** Root `index.md` → topic `*/index.md` → concept `.md` files.
+2. **Indexes are source of truth for navigation.** Root `index.md` → topic / `references` `index.md` → concept `.md` files.
 3. **One rename = three updates.** If you rename a file, update: filename, every markdown link to it, and frontmatter `title` only if the display name should change.
-4. **No temporary audit scripts left in the repo.** Prefer inline one-off commands; delete any `_audit*.py` (or similar) before finishing.
+4. **Cite sources on every answer.** End replies with the file(s) used (see Answer format).
+5. **No temporary audit scripts left in the repo.** Prefer inline one-off commands; delete any `_audit*.py` (or similar) before finishing.
 
 ## Repo structure (how this OKF was built)
 
 ### Organizing principle
 
-Concepts are grouped by **relevance / topic**, not by source PowerPoint/Word file and not by old document-type dumps (`policies/`, `playbooks/`, `references/`).
+Day-to-day concepts are grouped by **relevance / topic**.
 
 - Related knowledge lives in the **same topic folder** (e.g. all Okta/SCIM/Freshservice access docs under `access/`).
-- Slides from multi-topic decks (e.g. Spicy Mint) were **split by topic** into concept files — decks were not kept as whole documents.
+- Spicy Mint slides were **split by topic** into concept files for how-to answers.
+- **All** source Office extracts (28 files) live in **one** folder: `references/` — do not recreate `policies/` or `playbooks/`.
 - Prefer one concept file per coherent subject; merge only when it is clearly the same procedure/standard.
 
-### Topic folders
+### Topic folders (preferred for how-to)
 
 | Folder | Keep together |
 |--------|----------------|
@@ -43,39 +45,68 @@ Concepts are grouped by **relevance / topic**, not by source PowerPoint/Word fil
 | `ingestion/` | HVR Freshservice requests and incident reporting |
 | `standards/` | Naming dictionary, standards index, project evaluator rules |
 | `labs/` | Lab provisioning and cloud prerequisites |
-| `deprecated/` | Archived or superseded concepts only — do not use for new work |
 
-Root [`index.md`](../../../index.md) lists these folders. Each folder has its own `index.md` listing that folder’s concept files.
+### Source extracts (single folder)
+
+| Folder | Keep together |
+|--------|----------------|
+| `references/` | Active Office extracts (standards, playbooks, refs, Spicy Mint decks) — listed in `references/index.md` |
+| `source-documents/` | Original Office binaries — not for agent Q&A reads |
+
+Root [`index.md`](../../../index.md) lists these folders. Each knowledge folder has its own `index.md`.
 
 ### What was removed on purpose (do not bring back)
 
-- **No** `policies/`, `playbooks/`, `references/` layout for agent-facing concepts.
-- **No** `assets/` folder — image meaning is baked into concept Markdown (image descriptions in the prose), not binary media.
+- **No** separate `policies/` or `playbooks/` folders — everything source-shaped is under `references/` only.
+- **No** `deprecated/` folder and **no** archived / draft-copy / do-not-use extracts (e.g. `(Archived) CP Data Domain Hierarchy`, draft handbook copy, `*_old_don_t_use`, release template draft).
+- **No** `assets/` folder — image meaning is baked into concept Markdown.
 - **No** committed Python / conversion tooling / `okf-office-to-bundle` skills in this repo.
-- **No** agent-facing listing of the private Office archive; provenance may use `office://…` filenames only.
+- **No** agent Q&A against `source-documents/` binaries.
 - **No** bulky generated frontmatter like `generated` / `sources` on concepts — keep navigation fields only.
 
 ### Concept file conventions
 
 - Filename: kebab-case, descriptive, stable (`okta-scim-and-groups.md`, not vague names).
-- Frontmatter: keep lean — typically `title` (and existing OKF fields already on the file). Do not reintroduce heavy generated metadata.
-- Link text in the topic `index.md` should match the concept `title`.
-- New concept → put it in the **matching topic folder**, add a bullet to that folder’s `index.md`, and only add a new root topic if nothing fits (rare).
-- Superseded content → move under `deprecated/`, link from `deprecated/index.md`, and remove or retarget links from the live topic index.
+- Frontmatter: keep lean — typically `title` (and existing OKF fields already on the file).
+- Link text in each folder `index.md` should match the concept `title`.
+- New how-to concept → matching **topic** folder + that folder’s `index.md`.
+- New/updated **source extract** → `references/` + `references/index.md` only if it is active (not archived / draft-copy / do-not-use).
+- Do not re-add tagged obsolete sources; prefer the live topic or current extract instead.
 
 ### When adding or moving content
 
-1. Ask: “Which topic folder would a platform engineer look in?” — place it there with related files.
-2. Do **not** recreate source-deck shaped files or dump folders.
-3. Update the topic `index.md` (and root `index.md` only if adding a new topic).
-4. Verify every new/changed link resolves to a real file (see below).
+1. Ask: “Which topic folder would a platform engineer look in?” — place how-to there.
+2. Original Office extract or Spicy Mint deck → `references/` only if active. Do not invent paths.
+3. Update the relevant `index.md`.
+4. Verify every new/changed link resolves to a real file.
 
 ## When answering from this knowledge base (Retool agent or local)
 
-1. Read `index.md` (or the relevant topic `index.md`) first.
-2. Call `readRepoFile` (or open the file) only with an **exact** repo-relative path from that index (e.g. `access/okta-scim-and-groups.md`).
-3. Never pass a full GitHub URL as `path`.
-4. If a read returns null / not found: re-read the topic index and use a listed path — do not retry with a guessed variant.
+1. Read `index.md` (or the relevant topic / `references` index) first.
+2. Spicy Mint release by number → `references/index.md` → matching `references/spicy-mint-N-…md`.
+3. How-to / standards → prefer topic folders; use `references/` for original extracts or release overviews.
+4. Call `readRepoFile` only with an **exact** repo-relative path from an index.
+5. Never pass a full GitHub URL as `path`. Do not read binaries from `source-documents/`.
+6. If a read returns null / not found: re-read the index — do not guess paths.
+7. **Always cite** the file(s) used at the bottom of the answer.
+
+## Answer format (citations required)
+
+Every user-facing answer that used OKF files must end with:
+
+```text
+<answer body>
+
+---
+Sources:
+- Referred from `<repo-relative-path>` (`<document title>`)
+```
+
+Rules:
+- List **every** file you actually read and relied on (one bullet each).
+- Use the exact path (e.g. `snowflake/key-pair-authentication-migration.md` or `references/spicy-mint-4-release-deck-839954.md`).
+- Include the doc `title` from frontmatter when known.
+- If nothing in the repo answered the question, say so and omit fake sources.
 
 ## When editing docs or indexes
 
@@ -84,9 +115,9 @@ Before finishing any OKF markdown change:
 1. List real `.md` files (e.g. `git ls-files '*.md'`).
 2. Extract every `](...*.md)` link from all `index.md` files (and any other edited docs).
 3. Confirm each link resolves to an existing file relative to the linking file.
-4. Confirm each concept file is linked from its topic `index.md` (unless intentionally unlisted).
+4. Confirm each concept file is linked from its folder `index.md` (unless intentionally unlisted).
 5. Prefer index **link text** matching the file’s frontmatter `title`.
-6. Confirm the file still sits with **related** concepts in the correct topic folder.
+6. Confirm how-to files still sit with **related** concepts in the correct topic folder.
 
 ## Known correct example
 
@@ -96,8 +127,14 @@ Before finishing any OKF markdown change:
 
 ## Retool agent instructions snippet
 
-If updating agent Instructions, include:
-
 ```text
-Never invent file paths. Always read index.md (or the topic index) first, then call readRepoFile only with exact paths from those indexes (e.g. access/okta-scim-and-groups.md). Concepts are grouped by topic folders (access, snowflake, visualization, …), not by source Office decks.
+Never invent file paths. Always read index.md (or the matching folder index) first, then call readRepoFile only with exact paths from those indexes.
+- How-to / standards: prefer topic folders (access, snowflake, visualization, …).
+- Original extracts or Spicy Mint release by number: references/index.md then the listed file (all 28 source extracts are under references/ only).
+
+Always end every answer with citations of files you used:
+
+---
+Sources:
+- Referred from `<path>` (`<title>`)
 ```

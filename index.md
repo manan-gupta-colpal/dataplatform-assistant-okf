@@ -1,13 +1,16 @@
 ---
 okf_version: "0.3"
 title: "Data Platform Assistant Knowledge"
-description: "OKF v0.3 bundle organized by topic (access, orchestration, snowflake, analytics engineering, visualization, architecture, ingestion, standards, labs)."
+description: "OKF v0.3 bundle organized by topic, with all active source Office extracts in a single references/ folder."
 ---
 
 # Data Platform Assistant Knowledge
 
 Concepts are grouped by **relevance**, not by source PowerPoint/Word file.
 Start from a topic folder index, then open the matching concept.
+For **original Office extracts** or a **Spicy Mint release by number**, open [References](references/index.md).
+
+## Topic folders (preferred for how-to)
 
 * [Access and identity](access/index.md) - Okta, SCIM, Freshservice access requests, and role provisioning.
 * [Orchestration](orchestration/index.md) - Airflow standards and container/Dockerfile deployment practices.
@@ -18,4 +21,7 @@ Start from a topic folder index, then open the matching concept.
 * [Ingestion](ingestion/index.md) - HVR and related Freshservice request/incident flows.
 * [Standards](standards/index.md) - Naming dictionaries, standards index, and project evaluator rules.
 * [Labs](labs/index.md) - Lab provisioning and cloud prerequisites.
-* [Deprecated](deprecated/index.md) - Archived or superseded concepts; do not use for new work.
+
+## Source extracts
+
+* [References](references/index.md) - Active Office-document extracts, including Spicy Mint release decks (no archived / draft-copy / do-not-use files).

@@ -1,13 +1,11 @@
 ---
 type: Playbook
-title: "Prerequisites (deprecated)"
-description: "Superseded prerequisites guide; do not use."
-tags: [lab, deprecated]
-status: deprecated
+title: "Prerequisites-snowflake-bigquery-cloud-function"
+description: "Knowledge extracted from Prerequisites-snowflake-bigquery-cloud-function.docx."
+tags: [playbook]
 ---
-This concept covers **Prerequisites (deprecated)**. Knowledge is grouped by topic (not by source document).
 
-This source is marked archived or superseded in its filename; treat it as historical.
+This concept was extracted from the source Office document `Prerequisites-snowflake-bigquery-cloud-function.docx`.[^src-118d16]
 
 # Content
 
@@ -21,53 +19,33 @@ The centralized Cloud Function lives in data-platforms-infrastructure and syncs 
 
 ## Recommended sequence
 
-GCS trigger buckets — must exist before Iceberg conversion (Snowflake writes Iceberg files to those external volumes).
-
-Iceberg table conversion — convert CON/CUR tables after buckets exist.
+Iceberg table conversion — convert CON/CUR tables to Iceberg (GCS storage for those tables is already in place when Iceberg tables exist).
 
 GCP service accounts — request via Global Cloud Engineering (needed before the Cloud Function deploy).
 
 Open the Cloud Function PR — only after Dev and Prod prerequisites above are complete.
 
-# 1. GCS trigger buckets
+# 1. Iceberg table conversion
 
-Create (or confirm) the layer buckets before Iceberg conversion.
-
-## Important: PD GCS path behavior (CI/CD)
-
-Iceberg builds through the CI/CD PD blue-green path (sf_deploy_pd_db.py) create tables in the temporary PD database (e.g. GIT_CON_PD). Snowflake hardcodes the PD database name into the GCS path at create time. CI/CD then renames the table into the consumer database (e.g. GIT_CON), but the GCS path stays under the PD root.
-
-Because CI/CD always creates and replaces tables via a _PD database, a CI/CD PD full refresh does not change the GCS base location — it remains the _PD path even when the logical table lives in the consumer database.
-
-GIT example (shorthand: dev-analytics-git-con-git_con_pd / dev-analytics-git-cur-git_cur_pd):
-
-gs://dev-analytics-git-con/GIT_CON_PD/...
-gs://dev-analytics-git-cur/GIT_CUR_PD/...
-
-The Cloud Function allowlist includes {NAME}_CON_PD / {NAME}_CUR_PD as well as {NAME}_CON / {NAME}_CUR.
-
-Airflow incremental runs do not rewrite the root path. The GCS base location changes only on a full refresh triggered via Airflow, which bypasses the _PD database workflow used by CI/CD.
-
-Generalize:
-
-gs://dev-analytics-{name}-con/{NAME}_CON_PD/...
-gs://dev-analytics-{name}-cur/{NAME}_CUR_PD/...   # domains only
-
-# 2. Iceberg table conversion
-
-After the GCS buckets exist, convert tables in your target databases to Iceberg format:
+Convert tables in your target databases to Iceberg format:
 
 For detailed conversion steps, refer to the Iceberg Migration Document: Iceberg Migration Document
 
 Complete this in Dev first, then Prod.
 
-# 3. GCP service accounts (for Cloud Function users)
+## Note: CI/CD _PD GCS paths
+
+Iceberg builds through CI/CD PD create tables in a temporary _PD database. Snowflake hardcodes that PD database name into the GCS path. After rename into the consumer database, the path typically remains under {NAME}_CON_PD / {NAME}_CUR_PD (for example gs://dev-analytics-git-con/GIT_CON_PD/...).
+
+That _PD path is integrated into the CI/CD pipeline and stays static unless an Airflow full refresh bypasses the _PD workflow and changes the GCS location. Airflow incremental runs do not rewrite the root path. The Cloud Function allowlist includes both {NAME}_{LAYER} and {NAME}_{LAYER}_PD roots.
+
+# 2. GCP service accounts (for Cloud Function users)
 
 If you want your domain/division to use the Iceberg BQ Cloud Function, you must request the required runtime service accounts and roles.
 
 ## What you do
 
-Submit a Fresh service request to Global Cloud Engineering.
+Submit a service request to Global Cloud Engineering.
 
 Ask them to create the runtime SAs and attach the roles below (use cloudeng-tf PR #5592 as the example).
 
@@ -94,7 +72,7 @@ organizations/775078138164/roles/CP_BigQuery_Connection_User
 
 Also request:
 
-Reader access on that SA’s trigger bucket (org pattern cp_storage_reader / bucket readers)
+Reader access on that SA’s trigger bucket dev|prd-analytics-{name}-{con|cur} (org pattern cp_storage_reader / bucket readers)
 
 Permission for the data-platforms-infrastructure GitHub Workload Identity to use the SA (serviceAccountUser)
 
@@ -135,29 +113,31 @@ Examples for key fin (domain):
 
 Once all prerequisites are met in Dev and Prod:
 
-1. Open a pull request in data-platforms-infrastructure repo.
+1. Open a pull request in data-platforms-infrastructure.
 
-2. Prefer shipping Dev gcp/development/.../domains.json first, validate, then Prod.
+2. Add your domain or division to Dev first by editing gcp/development/cloud_functions/iceberg_bq_sync/domains.json. Merge and validate the Dev Cloud Function before adding the same key to gcp/production/cloud_functions/iceberg_bq_sync/domains.json.
 
 3. Use PR #1714 as the shape of the change (append the lowercase key to domains[] or divisions[]).
 
-4. After merge, confirm the Deploy Iceberg BQ Sync workflow succeeds and historical bootstrap runs.
+4. After merge, confirm the Deploy Iceberg BQ Sync GitHub Actions workflow succeeds and that historical bootstrap completes. Then verify in BigQuery (cp-aat-dev-iceberg for Dev, cp-aat-prd-iceberg for Prod) that external tables were created for all eligible Iceberg tables in the onboarded layers:
+
+Domains: {name}_cur and {name}_con (for example git_cur_* and git_con_* datasets)
+
+Divisions: {name}_con only (for example hills_con_* datasets)
+
+Spot-check that tables are EXTERNAL with Iceberg source format, and that the set of BigQuery tables matches the eligible Iceberg inventory in Snowflake for those layers.
 
 ## Checklist (in order)
-
-☐  GCS buckets exist (Dev)
 
 ☐  Iceberg conversion complete (Dev)
 
 ☐  Runtime SAs requested/created (Dev) — SR to Global Cloud Engineering → cloudeng-tf PR
 
-☐  GCS buckets exist (Prod)
-
 ☐  Iceberg conversion complete (Prod)
 
 ☐  Runtime SAs requested/created (Prod)
 
-☐  Open infra Cloud Function PR only after the above
+☐  Open Cloud Function PR only after the above changes are completed for either Dev or Prod
 
 | Scope | What gets deployed |
 
@@ -166,14 +146,6 @@ Once all prerequisites are met in Dev and Prod:
 | Domain (e.g. fin) | CON + CUR Cloud Functions |
 
 | Division (e.g. hills) | CON only |
-
-| Env | Buckets required |
-
-| --- | --- |
-
-| Dev | dev-analytics-{name}-con (+ …-cur for domains) |
-
-| Prod | prd-analytics-{name}-con (+ …-cur for domains) |
 
 | Scope | Databases |
 
@@ -211,17 +183,14 @@ Once all prerequisites are met in Dev and Prod:
 
 | Cloud Functions | refresh-iceberg-metadata-fin-con, …-fin-cur |
 
-| Dev buckets | dev-analytics-fin-con, dev-analytics-fin-cur |
+| Trigger buckets (for SA reader grants) | dev-analytics-fin-con / …-cur, prd-analytics-fin-con / …-cur |
 
-| Prod buckets | prd-analytics-fin-con, prd-analytics-fin-cur |
-
-| Typical post-PD GCS roots | FIN_CON_PD, FIN_CUR_PD inside those buckets |
+| Typical CI/CD PD GCS roots | FIN_CON_PD, FIN_CUR_PD |
 
 # External links found in the source
 
 - https://docs.google.com/document/d/1qPycTQbPfmQ-WdNZWBst0DXVa73LcW-kyHOQVNXWZ18/edit?usp=sharing
 - https://github.com/colpal/cloudeng-tf/pull/5592
+- https://github.com/colpal/data-platforms-infrastructure/pull/1714
 
-: Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx
-
-: Prerequisites-snowflake-bigquery-cloud-function_old_don_t_use.docx
+[^src-118d16]: Prerequisites-snowflake-bigquery-cloud-function.docx

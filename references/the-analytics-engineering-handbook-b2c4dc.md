@@ -1,13 +1,11 @@
 ---
 type: Policy
-title: "Analytics Engineering Handbook (draft copy)"
-description: "Draft duplicate of the handbook; prefer analytics-engineering/handbook.md."
-tags: [dbt, draft, deprecated]
-status: deprecated
+title: "The Analytics Engineering Handbook_"
+description: "Knowledge extracted from The Analytics Engineering Handbook_.docx."
+tags: [policy, standard]
 ---
-This concept covers **Analytics Engineering Handbook (draft copy)**. Knowledge is grouped by topic (not by source document).
 
-This source is a draft or template; content may be incomplete.
+This concept was extracted from the source Office document `The Analytics Engineering Handbook_.docx`.[^src-b2c4dc]
 
 # Content
 
@@ -167,7 +165,7 @@ Layer Prefix: int_
 
 (The primary transformation layer where complex business logic is applied to create enriched data models.)
 
-What it is: This is where complex business transformations are applied to the data, including joins, aggregations, and calculated fields. It is often the most complex,and least prescriptive layer of the dbt project..
+What it is: This is where complex business transformations are applied to the data, including joins, aggregations, and calculated fields. It is often the most complex,and least prescriptive layer of the dbt project. .
 
 What it does: It contains the bulk of the transformation logic needed to produce the final data mart from staging layer models.
 
@@ -597,7 +595,7 @@ Use underscores in column and table names; do not use special characters, spaces
 
 Lint your code before pushing it to Github.
 
-Do not commit.log files or user.yml files to the repository.
+Do not commit .log files or user.yml files to the repository.
 
 Readability: Always add a single new line before starting a new CTE, before a FROM statement, and after a config block to enhance readability.
 
@@ -613,7 +611,7 @@ Refer to the SQL Linting Guidance for the complete list of SQL coding rules that
 
 ### Use macros to apply the DRY (Don’t Repeat Yourself) principle i.e. reduce repetition.
 
-Good macros are Generalized, Reusable, Intentional, Documentated and Testable (GRID-T).
+Good macros are Generalized, Reusable, Intentional, Documented and Testable (GRID-T).
 
 Use macros primarily as a SQL generator. Do not do DML operations in your macros, unless absolutely necessary to achieve idempotency. Such cases will be subject to review.
 
@@ -699,6 +697,10 @@ name: The name of the source table.
 
 description: A clear, semantic description of the source table's business purpose.
 
+### 5.2.5 DBT Model Configuration
+
+### The DBT alias configuration should never be used. This configuration adds confusion on our table naming standards and breaks the preconception that locating a particular model in DBT or vice versa in Snowflake is trivial.
+
 ## 5.3. Documentation Standards
 
 Purpose
@@ -742,7 +744,7 @@ For models in the public marts layer, documentation must be comprehensive. The s
 
 File Organization:
 
-The model's.yml configuration file (e.g., fct_orders.yml) must reside in the same folder as the model's.sql file.
+The model's .yml configuration file (e.g., fct_orders.yml) must reside in the same folder as the model's .sql file.
 
 Reusable documentation blocks must be written in a Markdown (.md) file (e.g., docs.md).
 
@@ -750,9 +752,9 @@ This Markdown documentation file must be placed in a metadata subdirectory.
 
 Documentation Strategy:
 
-For Reusable Concepts: For columns that appear in multiple models (e.g., customer_id, order_id), create a dedicated docs block in the.md file. In the.yml file, reference this block using the {{ doc("block_name") }} macro. This promotes consistency and reusability.
+For Reusable Concepts: For columns that appear in multiple models (e.g., customer_id, order_id), create a dedicated docs block in the .md file. In the .yml file, reference this block using the {{ doc("block_name") }} macro. This promotes consistency and reusability.
 
-For Specific Concepts: For columns whose definition is unique to the current model, write the description inline directly within the.yml file.
+For Specific Concepts: For columns whose definition is unique to the current model, write the description inline directly within the .yml file.
 
 Example:
 
@@ -783,7 +785,7 @@ The identifier for the customer associated with this order. This can be used to 
 
 
 
-Step 2: Create the model's.yml file in the main folder. This file references the docs blocks created in Step 1 and handles testing configuration.
+Step 2: Create the model's .yml file in the main folder. This file references the docs blocks created in Step 1 and handles testing configuration.
 
 Path: /models/curated/marts/finance/fct_orders.yml
 
@@ -859,7 +861,7 @@ Dynamic Routing: When dbt jobs are triggered via CI/CD pipelines, dbt-common aut
 
 CI/CD Overwrites: All in-project warehouse configurations are overwritten during CI/CD execution. Developers should not attempt to manually assign warehouses within their dbt projects for productionized models.
 
-Exceptions: If a model or domain requires a custom warehouse setup, developers must request an exception by contacting dp_warehousing_owners@colpal.com for a review
+Exceptions: If a model or domain requires a custom warehouse setup, developers must request an exception by contacting dp_warehousing_owners@colpal.com for a review.
 
 Use case: A scenario in which data is used to achieve a business goal or solve a business problem, including the personas impacted, objectives, and business value.
 
@@ -867,17 +869,21 @@ Data model: A logical representation of a Colgate business domain in the form of
 
 Data product: A high-quality, consumable dataset (in a consumption layer) that people across an organization can easily access and apply to different business use cases.
 
-# 7. Requesting Support
+2026-06-23 - Added FAQ section to the document.
 
-Support for issues on our Data Platform is broken down into a 3 Tier structure:
+2026-02-19 - Curated and Consumption Marts were transitioned from utilizing Secure Views to standard Views.
 
-In order to escalate support requests from Tier 1 to Tier 2, Tier 1 support teams can fill out the support form provided by the Data Platforms Solutions Architecture team.
+2025-07-16 - Descriptions were added to required fields for source models in production. For a source to be considered "production ready," the sources.yml file must now mandate that each listed source table includes a clear, semantic description of its business purpose.13
 
-If the issue requires escalation to Tier 3, the Solution Architecture team will handle the escalation - do not directly escalate support requests from Tier 1 to Tier 3. Support requests that do not abide by the outlined support structure will not be prioritized. The flow diagram below visually outlines the full support model:
+2026-07-10 - Added an explicit prohibition of the DBT  `alias` configuration (section 5.2.5). This was previously grandfathered under naming conventions, but an explicit prohibition was added after its use led to a P&R issue.
 
-# Spicy Mint Q2 / 2026
+2026-06-23 - My data is pre-curated and doesn’t require additional transformations before marts. Do I need a staging and intermediate layer?
 
-A section has been added outlining the Data Platforms support model.
+Yes. Staging and intermediate layers are required even when they act as pure pass-throughs.
+
+The staging layer is the single entrypoint for source data into the transformation layer, and the canonical place for type casting and column renaming. It has to exist preemptively: when a source schema or its data inevitably evolves, staging is what isolates that change from everything downstream.
+
+The intermediate layer exists for the same reason, one step further in. Future needs such as evolving KPI definitions, status filtering, or business-rule changes need a place to live. Reserving that space up front means those changes happen inside the existing chain rather than forcing a new model to be inserted later, which risks unexpected impact on downstream marts.
 
 | Layer | Default | Second Choice | When to switch? |
 
@@ -895,34 +901,13 @@ A section has been added outlining the Data Platforms support model.
 
 | Consumption Marts | View | Incremental | For large frequently refreshed application datasets |
 
-|  | Tier 1 | Tier 2 | Tier 3 |
-
-| --- | --- | --- | --- |
-
-| Team responsible & contact | Data Delivery and/or Domain Team | Data Platforms - Solution Architecture | Data Platforms - Data Warehousing |
-
-| Description | Users of the Data Platform as well as domain repository owners have responsibility over the individual DBT model(s) they have authored and/or approved into their environment(s). This includes first-level troubleshooting such as investigating and resolving basic operational issues or errors in the platform. | The solution architecture team can offer advanced technical support to Tier 1 teams for more complex issues that require data platform expertise. Tier 2 will help analyze support requests to determine if they are truly platform related, and escalate to Tier 3 if appropriate. | Tier 3 support is for addressing systemic issues on the platform affecting multiple teams/domains. Once support requests reach this level, the goal will be to provide long-term remediation(s) and/or enhancement(s). |
-
-| Contact | Domain repository owner can be found in each repository’s CODEOWNER file under.github/ | Support Form Email | Email |
-
 # External links found in the source
 
-- https://docs.google.com/document/d/1SDOjjIl0gso8HZtReMFzvdpVBgZlC9HtJ0NaYrQqaFs/edit?tab=t.0
-- https://docs.google.com/spreadsheets/d/1FUAMdiQPGbJ7iwoeptxjDEBDMS9RZ59Y9H_YIxRhIjg/edit?gid=0#gid=0
-- https://docs.google.com/document/d/1_n_1Pa2XRA2NaOrX6e0FWFb1PSP6AkEPX3DEKsWBSYM/edit?tab=t.0#heading=h.q7dgxg46qe0e
-- https://docs.google.com/spreadsheets/d/1svWTqmRKT1MC2F67ztYXnMdDyn1tJ7ll7rmS8Wc7VyA/edit?gid=675372276#gid=675372276
-- https://docs.google.com/document/d/12Iuk2jgR3x271_tSGZtFhJIPJ0GiWh4D8bOg8xYVjDs/edit?tab=t.0#heading=h.ecf1fsh9cpvw
 - http://docs.md
-- https://colgate.link/platforms-support
+- https://drive.google.com/open?id=1aKoIgbNgPYlDMJTizHqzDGvEJZfMYZXCQxYW8duPkIs
+- https://drive.google.com/open?id=1zwIcvyhau9ECymANcWl57yiTcpYdqfLahFEg3PxgYIQ
+- https://docs.google.com/spreadsheets/d/1svWTqmRKT1MC2F67ztYXnMdDyn1tJ7ll7rmS8Wc7VyA/edit?gid=675372276#gid=675372276
+- https://docs.google.com/document/d/1_n_1Pa2XRA2NaOrX6e0FWFb1PSP6AkEPX3DEKsWBSYM/edit?tab=t.0#heading=h.q7dgxg46qe0e
+- https://docs.google.com/document/d/12Iuk2jgR3x271_tSGZtFhJIPJ0GiWh4D8bOg8xYVjDs/edit?tab=t.0#heading=h.ecf1fsh9cpvw
 
-# Image descriptions
-
-Plain-language text transcribed or described from extracted media so agents can use the visuals without opening the binary files.
-
-## airflow-standards-and-best-practices__image8.png
-
-Flowchart titled "3-Tier Support Model Workflow" in three columns: Tier 1 (Data Delivery/Domain), Tier 2 (Data Platform Solution Architecture), Tier 3 (Data Platform/Enterprise Architecture). Tier 1: Issue Observed → check GCP/Airflow playbook → initial troubleshooting/DQ checks → decision to resolve (Monitor & Verify) or escalate (gather info → Tier 2). Tier 2: receives ingestion/delivery issues → deeper analysis → resolve (communicate to Tier 1) or escalate systemic issues to Tier 3. Tier 3: troubleshoot → strategic guidance → long-term/architectural fix → communicate and implement. Shapes: green start, blue steps, red decisions, black terminals; vertical escalation up tiers, feedback loops down.
-
-: Draft Copy of The Analytics Engineering Handbook_.docx
-
-: Draft Copy of The Analytics Engineering Handbook_.docx
+[^src-b2c4dc]: The Analytics Engineering Handbook_.docx

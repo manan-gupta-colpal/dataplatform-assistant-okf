@@ -3,6 +3,7 @@
 OKF v0.3 knowledge bundle for Colgate data-platform standards, playbooks, and references.
 
 Concepts are organized **by topic** (not by source Office file). Start at [`index.md`](index.md).
+All original Office extracts live in one place: [`references/`](references/index.md).
 
 ## Topic folders
 
@@ -17,6 +18,12 @@ Concepts are organized **by topic** (not by source Office file). Start at [`inde
 | `ingestion/` | HVR / Freshservice request flows |
 | `standards/` | Naming, standards index, evaluators |
 | `labs/` | Lab provisioning and prerequisites |
-| `deprecated/` | Archived or superseded concepts |
+
+## Source extracts
+
+| Folder | Scope |
+|--------|--------|
+| `references/` | Active Office extracts + Spicy Mint decks (no archived/draft-copy/do-not-use) |
+| `source-documents/` | Original Office binaries (not for agent Q&A) |
 
 Image meaning (where extracted) is baked into concept Markdown. There is no `assets/` folder and no conversion skills in this repo.
